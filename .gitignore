@@ -1,0 +1,13 @@
+# Built from sql/load_data.sql, so not stored in the repo
+*.duckdb
+*.db
+*.wal
+
+# Raw source workbook: download it from the source link in the README
+KPMG_Dataset.xlsx
+
+# Temporary and system files
+~$*
+.DS_Store
+__pycache__/
+*.pyc

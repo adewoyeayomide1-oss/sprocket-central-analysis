@@ -1,0 +1,961 @@
+rank,priority_tier,first_name,last_name,gender,age,age_band,state,postcode,address,wealth_segment,job_industry_category,past_3_years_bike_related_purchases,owns_car,property_valuation
+1,High,Theresa,Cowper,Female,41,40-49,NSW,2529,88 Mifflin Pass,Mass Customer,Manufacturing,99,No,10
+1,High,Irvine,Headon,Male,61,60-69,NSW,2322,9 Hovde Way,Affluent Customer,IT,99,Yes,5
+1,High,Sammy,Borsi,Female,45,40-49,NSW,2289,0 Kipling Way,Mass Customer,Financial Services,99,No,7
+1,High,Wylie,Huntingdon,Male,51,50-59,NSW,2763,08822 Duke Road,Mass Customer,Financial Services,99,No,8
+1,High,Cissiee,Baylis,Female,66,60-69,NSW,2230,18 Dottie Park,High Net Worth,Financial Services,99,No,11
+1,High,Mikol,Eck,Male,42,40-49,QLD,4130,15621 Twin Pines Crossing,Mass Customer,Financial Services,99,Yes,9
+1,High,Clarine,Piecha,Female,53,50-59,QLD,4151,7523 Eggendart Hill,High Net Worth,Health,99,No,10
+1,High,Regine,Bownes,Female,65,60-69,VIC,3752,255 Loeprich Lane,Affluent Customer,Retail,99,No,9
+1,High,Pace,Clemonts,Male,27,Under 30,VIC,3122,335 Cambridge Hill,High Net Worth,Retail,99,No,7
+10,High,Hasheem,Groucock,Male,43,40-49,NSW,2034,12351 Spenser Pass,High Net Worth,Manufacturing,98,Yes,12
+10,High,Selle,Casper,Female,39,30-39,NSW,2880,34 Jay Hill,Mass Customer,Health,98,Yes,1
+10,High,Calhoun,Mussington,Male,25,Under 30,NSW,2019,176 Fallview Plaza,Mass Customer,Health,98,No,9
+10,High,Kizzee,Agget,Female,41,40-49,NSW,2213,122 Marcy Park,Affluent Customer,Manufacturing,98,No,10
+10,High,Colas,Gabbitas,Male,71,70+,NSW,2166,3094 Elka Place,High Net Worth,Retail,98,No,9
+10,High,Leticia,Hovenden,Female,20,Under 30,VIC,3178,54782 Lake View Parkway,Mass Customer,Retail,98,Yes,9
+16,High,Odessa,Mc Andrew,Female,36,30-39,NSW,2232,31756 Meadow Valley Lane,Mass Customer,Property,97,No,10
+16,High,Latrena,Walklate,Female,74,70+,NSW,2281,87 Sheridan Junction,High Net Worth,Telecommunications,97,Yes,8
+16,High,Geoff,Sitford,Male,52,50-59,NSW,2148,7 Elgar Road,Mass Customer,Financial Services,97,Yes,8
+16,High,Etan,Prinett,Male,47,40-49,NSW,2250,9082 Waywood Avenue,Mass Customer,Agriculture,97,Yes,8
+16,High,Menard,Venmore,Male,39,30-39,NSW,2197,5 Hoard Trail,High Net Worth,Retail,97,No,10
+16,High,Ferdinand,Billie,Male,52,50-59,NSW,2759,660 Carey Avenue,Mass Customer,Manufacturing,97,No,8
+16,High,Ardis,Taree,Female,57,50-59,QLD,4128,0 Emmet Trail,Affluent Customer,Manufacturing,97,Yes,9
+16,High,Daisy,Pollen,Female,24,Under 30,VIC,3167,61825 Debs Terrace,Mass Customer,Financial Services,97,No,9
+16,High,Ingmar,Okenden,Male,58,50-59,VIC,3216,1 Graceland Plaza,Mass Customer,Financial Services,97,Yes,2
+16,High,Nico,Chadwick,Male,64,60-69,VIC,3190,355 Roxbury Lane,Affluent Customer,Financial Services,97,No,8
+26,High,Giana,Staresmeare,Female,41,40-49,NSW,2770,8737 Scoville Center,Affluent Customer,Retail,96,Yes,7
+26,High,Jobie,Runacres,Female,42,40-49,NSW,2528,24960 Shopko Crossing,Mass Customer,Unknown,96,Yes,7
+26,High,Maximilian,Geffen,Male,62,60-69,NSW,2750,8634 Wayridge Pass,Mass Customer,Manufacturing,96,Yes,8
+26,High,Fonsie,Levane,Male,66,60-69,QLD,4011,83 Armistice Terrace,High Net Worth,Unknown,96,Yes,3
+26,High,Shellysheldon,Bichard,Male,63,60-69,QLD,4503,7199 Springview Parkway,Mass Customer,Financial Services,96,Yes,5
+26,High,Nady,Withinshaw,Female,49,40-49,QLD,4000,7 Brentwood Circle,High Net Worth,Unknown,96,No,7
+26,High,Patrice,Pariss,Male,63,60-69,QLD,4078,3745 Thierer Trail,Mass Customer,Financial Services,96,No,5
+26,High,Roch,Symson,Female,39,30-39,VIC,3073,016 Westport Park,High Net Worth,Manufacturing,96,No,9
+26,High,Keelby,Sudlow,Male,29,Under 30,VIC,3163,8042 Cherokee Court,High Net Worth,Manufacturing,96,No,8
+35,High,Aridatha,Sephton,Female,56,50-59,NSW,2340,422 Forster Circle,Mass Customer,Unknown,95,No,1
+35,High,Vittoria,Whitney,Female,36,30-39,NSW,2019,3 Surrey Court,High Net Worth,Unknown,95,No,11
+35,High,Guss,Karim,Male,49,40-49,NSW,2227,4 Warner Circle,Mass Customer,Manufacturing,95,No,11
+35,High,Maurizia,Ritmeyer,Female,37,30-39,NSW,2142,0 Express Lane,Mass Customer,Entertainment,95,Yes,6
+35,High,Randall,Mason,Male,43,40-49,NSW,2570,83497 Memorial Plaza,Mass Customer,Health,95,Yes,11
+35,High,Kiley,Grunder,Male,23,Under 30,QLD,4006,17393 Colorado Hill,Affluent Customer,Financial Services,95,Yes,8
+35,High,Franciska,Stigell,Female,49,40-49,VIC,3802,6 Anderson Junction,Mass Customer,Health,95,Yes,7
+35,High,Torry,de la Valette Parisot,Male,50,50-59,VIC,3168,36963 Pierstorff Terrace,Mass Customer,Telecommunications,95,Yes,9
+43,High,Vittorio,Boxen,Male,52,50-59,NSW,2148,3 Anthes Court,Mass Customer,Unknown,94,No,9
+43,High,Dorian,Emery,Female,19,Under 30,NSW,2168,67 Beilfuss Plaza,Mass Customer,Manufacturing,94,Yes,8
+43,High,Giselbert,Pickring,Male,58,50-59,NSW,2766,653 2nd Park,Affluent Customer,Manufacturing,94,Yes,8
+43,High,Davie,Blay,Male,32,30-39,NSW,2770,7021 5th Alley,Mass Customer,Financial Services,94,No,7
+43,High,Meade,McReedy,Female,49,40-49,NSW,2193,04153 Johnson Point,Affluent Customer,Financial Services,94,Yes,10
+43,High,Ginger,Unknown,Male,78,70+,NSW,2259,160 Fremont Point,Mass Customer,Unknown,94,No,8
+43,High,Rockwell,Matson,Male,22,Under 30,QLD,4573,3682 Crowley Point,High Net Worth,Retail,94,No,6
+43,High,Levy,Abramamov,Male,65,60-69,QLD,4037,6776 Anderson Center,Affluent Customer,Unknown,94,Yes,8
+43,High,Robenia,Monks,Female,58,50-59,QLD,4065,8 Fieldstone Street,Mass Customer,Manufacturing,94,No,9
+43,High,Fredia,Favelle,Female,43,40-49,QLD,4014,4 Arapahoe Terrace,Mass Customer,Unknown,94,Yes,8
+43,High,Jodi,Lermit,Female,63,60-69,QLD,4021,05 Corry Center,Mass Customer,Health,94,Yes,2
+43,High,Kylila,Basezzi,Female,72,70+,QLD,4217,64 Armistice Point,Mass Customer,Unknown,94,Yes,9
+55,High,Ludovico,Juster,Male,25,Under 30,NSW,2125,1 Talisman Avenue,Affluent Customer,Unknown,93,No,10
+55,High,Wolf,Craft,Male,22,Under 30,NSW,2148,7513 Swallow Drive,Affluent Customer,Retail,93,Yes,9
+55,High,Averil,Ackery,Male,47,40-49,NSW,2093,344 Darwin Junction,Mass Customer,Retail,93,Yes,12
+55,High,Eachelle,Noirel,Female,43,40-49,NSW,2292,80 Schiller Center,Affluent Customer,Health,93,Yes,6
+55,High,Daryle,Marginson,Male,31,30-39,NSW,2121,21316 Ohio Place,Mass Customer,Agriculture,93,Yes,12
+55,High,Nicole,Ruckhard,Female,48,40-49,QLD,4560,23694 Leroy Place,Affluent Customer,Health,93,Yes,3
+55,High,Garreth,Minett,Male,56,50-59,VIC,3163,21667 Randy Crossing,Affluent Customer,Unknown,93,Yes,7
+55,High,Hagen,MacCarter,Male,34,30-39,VIC,3172,7 Ramsey Trail,Affluent Customer,Entertainment,93,Yes,9
+63,High,Iain,Haversham,Male,67,60-69,NSW,2120,170 Briar Crest Place,Mass Customer,Retail,92,Yes,10
+63,High,Tamar,Windmill,Female,78,70+,NSW,2207,4669 Troy Place,Affluent Customer,Manufacturing,92,No,10
+63,High,Tannie,Gambrell,Male,50,50-59,QLD,4710,49 Surrey Point,Affluent Customer,Financial Services,92,No,4
+63,High,Renie,Fiveash,Female,25,Under 30,QLD,4508,2 Anniversary Trail,High Net Worth,Health,92,No,4
+63,High,My,Chaston,Male,51,50-59,VIC,3765,74613 Northport Park,Affluent Customer,Manufacturing,92,Yes,9
+68,High,Jehu,Prestedge,Male,18,Under 30,NSW,2138,88 Annamark Avenue,High Net Worth,Manufacturing,91,Yes,12
+68,High,Celeste,Fretson,Female,37,30-39,NSW,2166,14709 Portage Avenue,Mass Customer,IT,91,No,9
+68,High,Ange,Chitham,Female,26,Under 30,NSW,2560,00003 Hoffman Pass,Mass Customer,Agriculture,91,No,8
+68,High,Gardiner,Gypps,Male,26,Under 30,NSW,2166,1 Elgar Alley,Mass Customer,Retail,91,Yes,9
+68,High,Sim,Constantinou,Male,25,Under 30,NSW,2010,41002 Loomis Park,Mass Customer,Property,91,No,9
+68,High,Wallace,Newart,Male,40,40-49,QLD,4650,29007 Dapin Street,Mass Customer,IT,91,No,1
+68,High,Otha,Langworthy,Female,50,50-59,VIC,3130,678 Lyons Trail,Mass Customer,Financial Services,91,Yes,10
+68,High,Andee,Huke,Female,46,40-49,VIC,3858,4810 Kim Park,Mass Customer,Manufacturing,91,No,2
+76,High,Sunny,Christescu,Female,42,40-49,NSW,2209,6668 Blue Bill Park Plaza,Mass Customer,Financial Services,90,No,10
+76,High,Queenie,Learie,Female,69,60-69,NSW,2073,7 Sauthoff Park,Mass Customer,Property,90,No,11
+76,High,Malorie,Votier,Female,27,Under 30,QLD,4509,6160 Weeping Birch Hill,Affluent Customer,Manufacturing,90,No,5
+76,High,Dahlia,Shovlar,Female,51,50-59,VIC,3976,655 Glendale Trail,Affluent Customer,Unknown,90,Yes,3
+76,High,Bobby,Summersby,Male,74,70+,VIC,3350,1478 Oak Valley Park,Affluent Customer,Financial Services,90,No,2
+76,High,Harland,Messenger,Male,43,40-49,VIC,3934,27 Crownhardt Center,Mass Customer,Retail,90,No,10
+82,High,Padraig,Snel,Male,47,40-49,NSW,2114,12683 Mifflin Point,Mass Customer,Unknown,89,No,7
+82,High,Lark,Gonet,Female,45,40-49,NSW,2763,261 Orin Center,High Net Worth,Health,89,No,8
+82,High,Aloysius,Killingsworth,Male,60,60-69,NSW,2145,625 Mandrake Junction,Mass Customer,Unknown,89,No,9
+82,High,Geoff,Gwillym,Male,18,Under 30,NSW,2323,1 Eliot Plaza,Affluent Customer,Health,89,No,4
+82,High,Rafi,Brettelle,Male,61,60-69,NSW,2166,11 Brickson Park Alley,High Net Worth,Health,89,No,10
+82,High,Tessa,Friese,Female,41,40-49,QLD,4212,98158 Alpine Point,Mass Customer,Financial Services,89,No,9
+82,High,Dimitri,Tribbeck,Male,59,50-59,VIC,3165,93235 Hoard Trail,Affluent Customer,Unknown,89,No,6
+89,High,Dukie,Swire,Male,63,60-69,NSW,2500,64 Granby Parkway,Affluent Customer,Manufacturing,88,Yes,8
+89,High,Sybilla,MacCart,Female,30,30-39,NSW,2620,74 Welch Pass,Mass Customer,Financial Services,88,Yes,7
+89,High,Lek,Pimblett,Male,62,60-69,NSW,2460,97 Merrick Center,Mass Customer,Financial Services,88,Yes,2
+89,High,Markus,Pendrey,Male,58,50-59,NSW,2153,2382 Anthes Crossing,Affluent Customer,Health,88,Yes,10
+89,High,Bogey,Attew,Male,25,Under 30,QLD,4165,4 Monterey Road,Mass Customer,IT,88,Yes,9
+89,High,Konstanze,Hovie,Female,50,50-59,QLD,4370,351 Sunfield Lane,Mass Customer,Health,88,No,7
+89,High,Agna,Cowpe,Female,48,40-49,QLD,4114,2 Main Lane,Mass Customer,Property,88,Yes,3
+89,High,Kearney,Cuddehy,Male,20,Under 30,QLD,4207,98 Shoshone Road,Mass Customer,Retail,88,No,6
+89,High,Shelli,Bartholomaus,Female,54,50-59,VIC,3082,356 Carberry Avenue,Mass Customer,Health,88,Yes,7
+89,High,Rodolphe,Glenton,Male,43,40-49,VIC,3163,4787 Golf Terrace,Affluent Customer,Financial Services,88,No,7
+99,High,Zach,Hedman,Male,36,30-39,NSW,2566,62 Spaight Center,Affluent Customer,Financial Services,87,Yes,9
+99,High,Olive,Mozzi,Female,62,60-69,NSW,2567,26667 Rigney Place,Affluent Customer,Retail,87,Yes,9
+99,High,Killie,Densie,Male,20,Under 30,NSW,2042,62 Dryden Junction,Mass Customer,IT,87,Yes,10
+99,High,Errick,Burgin,Male,19,Under 30,NSW,2650,417 Killdeer Alley,Mass Customer,Entertainment,87,No,2
+99,High,Zabrina,Margram,Female,53,50-59,QLD,4053,1092 Kinsman Parkway,High Net Worth,Manufacturing,87,Yes,8
+99,High,Sofie,Worsfold,Female,63,60-69,QLD,4125,7 Maple Wood Plaza,Mass Customer,Retail,87,Yes,6
+99,High,Lavena,Seekings,Female,22,Under 30,VIC,3166,293 Mayfield Street,Mass Customer,Retail,87,No,10
+99,High,Harwell,Kleinstein,Male,24,Under 30,VIC,3818,7 Huxley Trail,Affluent Customer,Retail,87,No,5
+99,High,Glenda,Eliet,Female,43,40-49,VIC,3844,1 Fordem Way,Mass Customer,Unknown,87,No,7
+99,High,Clemmie,Bartoszewicz,Female,59,50-59,VIC,3197,727 Morrow Parkway,Mass Customer,Financial Services,87,No,9
+109,High,Teddy,Lagadu,Female,48,40-49,NSW,2759,2 Charing Cross Trail,High Net Worth,Unknown,86,No,8
+109,High,Anthony,Lindstrom,Male,20,Under 30,NSW,2205,427 Oak Avenue,Affluent Customer,Financial Services,86,Yes,10
+109,High,Launce,Gale,Male,78,70+,NSW,2777,4 Fordem Avenue,Mass Customer,Unknown,86,No,9
+109,High,Chickie,Brister,Male,60,60-69,QLD,4500,45 Shopko Center,Mass Customer,Manufacturing,86,Yes,6
+109,High,Lissa,Gawn,Female,55,50-59,QLD,4503,14183 Iowa Center,Mass Customer,Health,86,Yes,5
+109,High,Agnola,Batterson,Female,37,30-39,QLD,4305,216 Bultman Park,Mass Customer,Financial Services,86,No,3
+109,High,Andrea,Pendle,Female,79,70+,QLD,4500,31281 Meadow Valley Way,High Net Worth,Unknown,86,Yes,6
+109,High,Caritta,Compston,Female,59,50-59,VIC,3976,48971 Marquette Point,Mass Customer,Manufacturing,86,Yes,5
+109,High,Juliann,Siemantel,Female,70,70+,VIC,3046,28 Parkside Park,Mass Customer,Entertainment,86,No,8
+118,High,Arty,Strudwick,Male,53,50-59,NSW,2211,62 Melrose Court,Mass Customer,Health,85,Yes,10
+118,High,Jobina,Gobourn,Female,23,Under 30,QLD,4305,18 Grim Road,High Net Worth,Unknown,85,Yes,4
+118,High,Shadow,Yakutin,Male,50,50-59,QLD,4119,06 Dwight Park,Affluent Customer,Health,85,Yes,2
+118,High,Bertine,Smalles,Female,34,30-39,VIC,3028,7 Johnson Hill,Mass Customer,Financial Services,85,Yes,8
+122,High,Andromache,Bonafacino,Female,40,40-49,NSW,2015,74 Carpenter Street,Mass Customer,Retail,84,No,9
+122,High,Engracia,Dobbs,Female,58,50-59,NSW,2250,72 Eliot Place,Mass Customer,Health,84,No,8
+122,High,Daisi,Tinwell,Female,46,40-49,NSW,2777,19561 Express Street,Mass Customer,Financial Services,84,No,8
+122,High,Denny,Spleving,Female,44,40-49,NSW,2114,85420 Myrtle Road,Affluent Customer,Manufacturing,84,Yes,8
+122,High,Joane,Caldes,Female,39,30-39,NSW,2250,42 3rd Plaza,High Net Worth,Financial Services,84,Yes,7
+122,High,Blinnie,Roze,Female,57,50-59,QLD,4171,44557 Rutledge Court,High Net Worth,Entertainment,84,No,7
+122,High,Hanny,Treven,Female,26,Under 30,QLD,4118,5 Quincy Street,Mass Customer,Retail,84,No,4
+122,High,Leticia,Danovich,Female,76,70+,QLD,4307,2 Logan Avenue,Mass Customer,Entertainment,84,Yes,1
+122,High,Aldridge,Poskitt,Male,35,30-39,QLD,4161,7 Fordem Point,Mass Customer,Unknown,84,No,5
+122,High,Tannie,Petrakov,Male,66,60-69,QLD,4078,691 Valley Edge Alley,Affluent Customer,IT,84,No,6
+122,High,Nora,Anselm,Female,56,50-59,QLD,4342,2 Emmet Parkway,High Net Worth,Entertainment,84,Yes,5
+122,High,Cletis,Longley,Male,21,Under 30,VIC,3199,667 Waxwing Plaza,High Net Worth,Manufacturing,84,Yes,7
+122,High,Tanner,Terlinden,Male,22,Under 30,VIC,3106,2637 Monument Trail,Mass Customer,Manufacturing,84,No,11
+122,High,Anet,Roseman,Female,21,Under 30,VIC,3814,31 Melody Circle,Mass Customer,Financial Services,84,No,4
+136,High,Ethelred,Sissel,Male,43,40-49,NSW,2539,65 Rutledge Parkway,High Net Worth,Health,83,No,8
+136,High,Kellen,Pawelski,Female,72,70+,NSW,2193,125 Manufacturers Parkway,High Net Worth,Manufacturing,83,Yes,8
+136,High,Bunny,Leebetter,Female,51,50-59,QLD,4301,4 Lukken Lane,High Net Worth,Manufacturing,83,Yes,4
+136,High,Lucien,Unknown,Male,51,50-59,QLD,4305,777 Fairfield Court,High Net Worth,Financial Services,83,Yes,3
+136,High,Reiko,Degenhardt,Female,41,40-49,QLD,4280,50897 Northfield Road,High Net Worth,Financial Services,83,Yes,6
+136,High,Sloan,Pudney,Male,53,50-59,QLD,4557,6771 Pleasure Terrace,Affluent Customer,Financial Services,83,No,9
+136,High,Rhodie,Gaskall,Female,53,50-59,QLD,4170,251 Pierstorff Alley,Mass Customer,Unknown,83,Yes,9
+136,High,Leona,Shorrock,Female,66,60-69,QLD,4720,1560 Grim Avenue,Affluent Customer,Financial Services,83,Yes,1
+136,High,Winnifred,Beswetherick,Female,41,40-49,VIC,3040,61 4th Street,Mass Customer,Financial Services,83,No,10
+136,High,Jamal,Dudgeon,Male,52,50-59,VIC,3029,2712 Namekagon Crossing,Mass Customer,Financial Services,83,No,5
+136,High,Hallsy,Voysey,Male,47,40-49,VIC,3437,9 Westerfield Point,Mass Customer,Unknown,83,No,9
+136,High,Lauralee,Fudge,Female,30,30-39,VIC,3277,9460 Monument Park,Mass Customer,Health,83,No,4
+148,High,Tyne,Coate,Female,52,50-59,NSW,2218,90820 Thackeray Street,Mass Customer,Manufacturing,82,No,8
+148,High,Abbie,Oldman,Male,34,30-39,NSW,2168,4 North Drive,High Net Worth,Health,82,Yes,8
+148,High,Huberto,Mollatt,Male,56,50-59,NSW,2770,31121 Pierstorff Center,Mass Customer,Unknown,82,Yes,7
+148,High,Irvin,Bevans,Male,55,50-59,NSW,2046,5880 Hauk Street,Mass Customer,Manufacturing,82,No,11
+148,High,Jenny,Massy,Female,54,50-59,NSW,2470,6 Meadow Ridge Pass,Mass Customer,Telecommunications,82,Yes,2
+148,High,Don,Spratling,Male,48,40-49,NSW,2760,078 Erie Point,Affluent Customer,Property,82,Yes,10
+148,High,Ellwood,Budden,Male,19,Under 30,NSW,2192,79907 Randy Center,Mass Customer,Health,82,Yes,10
+148,High,Vivienne,Crayden,Female,29,Under 30,QLD,4173,69 Algoma Center,High Net Worth,Unknown,82,Yes,7
+148,High,Antonietta,Egle,Female,44,40-49,VIC,3805,590 Hagan Parkway,Mass Customer,Financial Services,82,No,7
+148,High,Palmer,Heaven,Male,22,Under 30,VIC,3754,5 Hoard Parkway,Affluent Customer,Financial Services,82,Yes,6
+148,High,Cliff,Philipsson,Male,50,50-59,VIC,3149,600 Artisan Drive,Mass Customer,Agriculture,82,No,10
+159,High,Gerri,Schimann,Female,48,40-49,NSW,2566,47 Kim Terrace,Mass Customer,Property,81,Yes,8
+159,High,Haskell,Moxted,Male,74,70+,NSW,2145,2941 Talisman Alley,Mass Customer,Manufacturing,81,No,9
+159,High,Marcelia,Copins,Female,71,70+,NSW,2259,330 Melby Terrace,Mass Customer,Unknown,81,Yes,8
+159,High,Esdras,Birchett,Male,67,60-69,NSW,2258,5287 Clarendon Plaza,Mass Customer,Entertainment,81,Yes,9
+159,High,Dexter,Shutle,Male,58,50-59,QLD,4005,07 Dayton Court,Mass Customer,Unknown,81,No,7
+159,High,Brynna,Tivers,Female,43,40-49,QLD,4272,0 Mayfield Parkway,Mass Customer,Financial Services,81,No,7
+159,High,Oswald,MacCarlich,Male,26,Under 30,QLD,4717,16 Mosinee Place,Mass Customer,Entertainment,81,No,1
+159,High,Becka,Hacon,Female,52,50-59,VIC,3791,1 Namekagon Point,Affluent Customer,Financial Services,81,No,9
+159,High,Harriet,Brattan,Female,31,30-39,VIC,3579,66 Ruskin Parkway,High Net Worth,Financial Services,81,No,1
+159,High,Adriane,Richardson,Female,41,40-49,VIC,3070,4 Randy Street,High Net Worth,Manufacturing,81,No,8
+169,High,Dwayne,Doel,Male,39,30-39,NSW,2223,5642 Debs Terrace,Affluent Customer,Financial Services,80,Yes,11
+169,High,Donn,MacGregor,Male,52,50-59,NSW,2046,0439 Mandrake Park,High Net Worth,Manufacturing,80,No,10
+169,High,Ajay,Worham,Female,38,30-39,NSW,2800,5 Homewood Road,Mass Customer,Manufacturing,80,Yes,6
+169,High,Kamila,Parsonage,Female,63,60-69,QLD,4131,31 Mccormick Court,Mass Customer,Property,80,No,8
+169,High,Darb,Unknown,Male,48,40-49,QLD,4034,780 Bonner Pass,Affluent Customer,Health,80,No,5
+169,High,Kylynn,Drowsfield,Female,42,40-49,VIC,3059,5 Trailsway Avenue,High Net Worth,Unknown,80,Yes,9
+175,High,Neile,Argent,Female,71,70+,NSW,2024,2548 Arrowood Pass,Mass Customer,Retail,79,No,10
+175,High,Emelen,Bidnall,Male,36,30-39,NSW,2026,11 Oak Terrace,Affluent Customer,Health,79,Yes,12
+175,High,Maddalena,Angood,Female,18,Under 30,NSW,2320,1 Bluejay Court,Affluent Customer,Manufacturing,79,No,4
+175,High,Jacqui,Devey,Female,22,Under 30,NSW,2261,656 Kennedy Crossing,High Net Worth,Financial Services,79,Yes,8
+175,High,Flore,Cashen,Female,39,30-39,NSW,2640,4 Vera Pass,High Net Worth,Health,79,No,4
+175,High,Cordie,Brankley,Female,63,60-69,NSW,2195,46 Westerfield Place,High Net Worth,Entertainment,79,No,6
+175,High,Catha,Davitt,Female,59,50-59,NSW,2567,192 South Junction,High Net Worth,Property,79,Yes,7
+175,High,Bryon,Goundry,Male,66,60-69,QLD,4165,005 Kensington Street,Mass Customer,Manufacturing,79,No,5
+175,High,Jared,Fendlow,Male,54,50-59,QLD,4211,6195 Bellgrove Lane,Mass Customer,Financial Services,79,No,7
+175,High,Andy,Deeming,Male,38,30-39,QLD,4556,63386 Talisman Hill,Affluent Customer,Manufacturing,79,Yes,8
+175,High,Devonne,Alderwick,Female,78,70+,VIC,3122,534 Lien Lane,High Net Worth,Unknown,79,Yes,7
+175,High,Perry,Whitehurst,Male,37,30-39,VIC,3155,0 Nelson Crossing,High Net Worth,Manufacturing,79,Yes,7
+175,High,Worthington,Ahmed,Male,45,40-49,VIC,3335,39408 Manufacturers Road,High Net Worth,Financial Services,79,No,3
+175,High,Eugenie,Brinson,Female,54,50-59,VIC,3073,7109 Grayhawk Avenue,Mass Customer,Entertainment,79,Yes,6
+189,High,Bessie,Roscow,Female,23,Under 30,NSW,2121,4185 Florence Trail,Mass Customer,Financial Services,78,No,10
+189,High,Aurie,Rhead,Female,55,50-59,NSW,2650,235 Mendota Court,Affluent Customer,Manufacturing,78,Yes,2
+189,High,Dorian,Stollen,Male,37,30-39,NSW,2026,72922 Cambridge Terrace,Mass Customer,Financial Services,78,Yes,11
+189,High,Poul,Gaskin,Male,67,60-69,NSW,2643,9 Killdeer Circle,High Net Worth,Telecommunications,78,No,2
+189,High,Brena,Schnitter,Female,35,30-39,QLD,4703,67 Shelley Street,Mass Customer,Manufacturing,78,No,5
+189,High,Dorian,Rustman,Male,43,40-49,QLD,4352,6156 Summit Center,Mass Customer,Manufacturing,78,No,7
+189,High,Laurel,Devennie,Female,41,40-49,QLD,4352,069 Hoard Pass,Affluent Customer,Manufacturing,78,No,5
+189,High,Paxon,Roomes,Male,41,40-49,VIC,3021,3 Express Lane,High Net Worth,Unknown,78,Yes,7
+189,High,Afton,Andrassy,Female,19,Under 30,VIC,3075,220 Cody Alley,Mass Customer,Retail,78,No,8
+198,High,Ansell,Tolhurst,Male,68,60-69,NSW,2232,13 Montana Place,Affluent Customer,Manufacturing,77,No,10
+198,High,Darlleen,Shalcras,Female,37,30-39,NSW,2010,383 Graceland Avenue,Mass Customer,Health,77,No,10
+198,High,Olia,O' Mullan,Female,44,40-49,NSW,2263,6315 Mendota Parkway,Mass Customer,Health,77,No,7
+198,High,Jacklin,Duchant,Female,77,70+,QLD,4132,9 Memorial Road,Mass Customer,Agriculture,77,No,4
+198,High,Artemis,Swanson,Male,40,40-49,VIC,3810,5 Melvin Park,Mass Customer,Agriculture,77,Yes,5
+203,High,Farlie,Petford,Male,49,40-49,NSW,2017,2330 Butternut Trail,High Net Worth,Unknown,76,No,10
+203,High,Mabelle,Wellbelove,Female,59,50-59,NSW,2219,800 Emmet Park,Affluent Customer,Financial Services,76,Yes,9
+203,High,Salomon,Perkins,Male,19,Under 30,NSW,2009,45 Banding Hill,Affluent Customer,Financial Services,76,Yes,10
+203,High,Lotty,Loach,Female,56,50-59,NSW,2380,78451 South Street,High Net Worth,Health,76,Yes,3
+203,High,Melany,Ladewig,Female,45,40-49,QLD,4130,3864 Sheridan Alley,Mass Customer,Financial Services,76,Yes,7
+203,High,Brooke,Arling,Male,56,50-59,VIC,3027,6 Melby Center,High Net Worth,Unknown,76,No,5
+209,High,Briant,Ladley,Male,38,30-39,NSW,2750,2 Schlimgen Terrace,Mass Customer,Agriculture,75,No,8
+209,High,Lea,Ilyinski,Female,20,Under 30,NSW,2026,895 Glendale Park,High Net Worth,Financial Services,75,No,12
+209,High,Fara,Sarath,Female,69,60-69,NSW,2168,540 Forest Run Plaza,Mass Customer,Unknown,75,No,7
+209,High,Son,Varney,Male,24,Under 30,NSW,2480,189 Bayside Court,Mass Customer,Property,75,Yes,7
+209,High,Cathleen,Le Teve,Female,67,60-69,QLD,4211,32834 Caliangt Way,High Net Worth,Unknown,75,No,3
+209,High,Felice,Dechelette,Male,19,Under 30,QLD,4051,4 Kingsford Trail,High Net Worth,Entertainment,75,No,4
+209,High,Laurie,Odlin,Female,34,30-39,VIC,3194,15669 Arizona Trail,High Net Worth,Health,75,No,10
+209,High,Jesse,Crosio,Male,23,Under 30,VIC,3133,9313 Mayer Street,Mass Customer,Unknown,75,Yes,8
+217,High,Bill,Unknown,Female,54,50-59,NSW,2170,6704 Pine View Lane,Mass Customer,Property,74,Yes,9
+217,High,Maurizio,Comi,Male,21,Under 30,NSW,2766,25805 Eagan Place,Affluent Customer,IT,74,No,9
+217,High,Clari,Voas,Female,62,60-69,NSW,2127,4110 Mifflin Center,Affluent Customer,Health,74,Yes,8
+217,High,Dorotea,Fenwick,Female,67,60-69,NSW,2016,72 Lukken Crossing,High Net Worth,Financial Services,74,No,11
+217,High,Logan,Colomb,Male,69,60-69,NSW,2761,266 Lakewood Terrace,Mass Customer,Unknown,74,Yes,8
+217,High,Noami,Cokly,Female,55,50-59,NSW,2038,2886 Buena Vista Terrace,Mass Customer,Manufacturing,74,Yes,11
+217,High,Tillie,Bisseker,Female,57,50-59,NSW,2104,59208 Barnett Avenue,High Net Worth,Manufacturing,74,No,12
+217,High,Nancie,Vian,Female,45,40-49,QLD,4814,85 Carioca Point,Mass Customer,Retail,74,Yes,5
+217,High,Cammy,Stoneham,Female,54,50-59,QLD,4680,8648 Green Alley,High Net Worth,Financial Services,74,No,3
+217,High,Delinda,Ech,Female,73,70+,VIC,3101,28 Golf View Terrace,Mass Customer,Agriculture,74,Yes,10
+217,High,Hanson,Eastes,Male,27,Under 30,VIC,3056,5735 Starling Plaza,Mass Customer,Manufacturing,74,Yes,9
+228,High,Vinny,Incogna,Female,64,60-69,NSW,2756,8 Grayhawk Circle,High Net Worth,Health,73,No,8
+228,High,Rupert,Marrow,Male,47,40-49,NSW,2760,2 7th Way,High Net Worth,Property,73,No,8
+228,High,Demetria,Bausor,Female,56,50-59,NSW,2097,97 Transport Plaza,Mass Customer,Entertainment,73,Yes,12
+228,High,Carola,Philler,Female,66,60-69,NSW,2145,1037 Roth Park,High Net Worth,Health,73,No,7
+228,High,Benedict,Rosas,Male,62,60-69,NSW,2142,898 Muir Court,High Net Worth,Financial Services,73,Yes,6
+228,High,Sibylla,Kibble,Female,55,50-59,NSW,2122,3 Ruskin Hill,High Net Worth,Health,73,No,9
+228,High,Kevina,Ferandez,Female,18,Under 30,QLD,4068,9608 Heffernan Drive,High Net Worth,Financial Services,73,No,9
+228,High,Julietta,Setchfield,Female,25,Under 30,QLD,4170,4 Manufacturers Crossing,High Net Worth,Unknown,73,Yes,8
+228,High,Stephen,Tittershill,Male,26,Under 30,VIC,3150,8 Scott Drive,High Net Worth,Financial Services,73,No,11
+228,High,Sonni,Milligan,Female,29,Under 30,VIC,3170,04769 Dahle Plaza,Mass Customer,Retail,73,Yes,9
+238,High,David,Napoleon,Male,56,50-59,NSW,2223,69 Garrison Point,High Net Worth,Unknown,72,No,11
+238,High,Aloysius,Glowacz,Male,38,30-39,NSW,2232,07 Susan Lane,Affluent Customer,Financial Services,72,No,10
+238,High,Alexina,Mabley,Female,42,40-49,NSW,2573,9 Rieder Junction,Mass Customer,Manufacturing,72,Yes,9
+238,High,Barthel,Docket,Male,32,30-39,QLD,4151,80 Scofield Junction,Mass Customer,IT,72,Yes,5
+238,High,Arel,Abramovitz,Male,60,60-69,QLD,4650,32249 Sycamore Way,Mass Customer,Health,72,No,4
+238,High,Emelia,Ackwood,Female,29,Under 30,QLD,4183,1 South Street,Mass Customer,Financial Services,72,Yes,9
+238,High,Loria,Tappington,Female,62,60-69,VIC,3038,3920 Swallow Junction,Mass Customer,Property,72,No,8
+238,High,Dmitri,Unknown,Male,26,Under 30,VIC,3690,4 Mallory Pass,High Net Worth,Financial Services,72,Yes,4
+238,High,Antoinette,Unknown,Female,37,30-39,VIC,3058,9 Derek Alley,Affluent Customer,Financial Services,72,No,9
+247,Medium,Ashby,Bispham,Male,36,30-39,NSW,2145,83716 Russell Lane,Affluent Customer,Retail,71,No,8
+247,Medium,Lucilia,Minshall,Female,65,60-69,NSW,2750,0237 Mallard Place,Mass Customer,IT,71,Yes,8
+247,Medium,Amabel,Unknown,Female,36,30-39,NSW,2144,3128 Mallory Pass,Mass Customer,Financial Services,71,Yes,6
+247,Medium,Inglebert,Butland,Male,51,50-59,NSW,2114,51837 Canary Center,Mass Customer,Financial Services,71,Yes,9
+247,Medium,Jaimie,Lancastle,Male,45,40-49,NSW,2750,0 Bay Drive,Mass Customer,Unknown,71,Yes,8
+247,Medium,Sherwin,Minocchi,Male,70,70+,NSW,2536,1 Alpine Crossing,Mass Customer,Unknown,71,Yes,8
+247,Medium,Tyne,Anshell,Female,25,Under 30,NSW,2560,93 Sutherland Terrace,Mass Customer,Unknown,71,Yes,8
+247,Medium,Claudine,Barstowk,Female,51,50-59,QLD,4000,1859 Forest Circle,High Net Worth,Property,71,Yes,11
+247,Medium,Mikel,McNess,Male,36,30-39,QLD,4122,3 Pleasure Drive,Mass Customer,Unknown,71,No,9
+247,Medium,Keriann,Newham,Female,42,40-49,QLD,4179,0193 Northland Street,Mass Customer,Financial Services,71,No,9
+247,Medium,Keely,Bointon,Female,29,Under 30,QLD,4154,55 Dorton Point,High Net Worth,Telecommunications,71,No,9
+247,Medium,Elsworth,Abbitt,Male,61,60-69,VIC,3500,9722 Northport Way,Mass Customer,Health,71,Yes,3
+259,Medium,Brien,Heaton,Male,66,60-69,NSW,2470,8 Novick Trail,Mass Customer,Health,70,Yes,2
+259,Medium,Jeanne,Darte,Female,62,60-69,NSW,2756,3 Homewood Park,Mass Customer,Unknown,70,Yes,7
+259,Medium,Bartram,Di Lucia,Male,56,50-59,NSW,2480,83509 Delaware Street,Mass Customer,Agriculture,70,Yes,3
+259,Medium,Timi,Duny,Female,64,60-69,NSW,2092,39192 Glendale Alley,High Net Worth,Telecommunications,70,No,12
+259,Medium,Cheston,Hritzko,Male,72,70+,NSW,2127,3 Service Center,Mass Customer,Manufacturing,70,Yes,9
+259,Medium,Tristam,Larose,Male,32,30-39,NSW,2137,9645 Moose Terrace,Mass Customer,Financial Services,70,No,11
+259,Medium,Davidde,Cockroft,Male,70,70+,NSW,2158,8 Kim Avenue,High Net Worth,Manufacturing,70,No,12
+259,Medium,Jamison,Cashin,Male,47,40-49,NSW,2477,7 Dunning Avenue,Mass Customer,Health,70,Yes,8
+259,Medium,Kata,Harrop,Female,67,60-69,NSW,2196,2 Ridgeway Avenue,Affluent Customer,Retail,70,Yes,10
+259,Medium,Myrtie,Ostrich,Female,21,Under 30,NSW,2251,320 Acker Drive,Affluent Customer,Property,70,Yes,7
+259,Medium,Harvey,Dwelley,Male,44,40-49,NSW,2077,59846 2nd Pass,Affluent Customer,Financial Services,70,No,9
+259,Medium,Loise,Iltchev,Female,50,50-59,QLD,4504,45 Becker Place,High Net Worth,Manufacturing,70,Yes,6
+259,Medium,Taber,Szymon,Male,70,70+,QLD,4659,984 Del Sol Junction,Affluent Customer,Agriculture,70,No,8
+259,Medium,Gilli,Christophers,Female,69,60-69,QLD,4575,53870 Jay Pass,Affluent Customer,Property,70,Yes,9
+259,Medium,Alfonso,Massel,Male,77,70+,VIC,3977,6065 Talisman Crossing,Mass Customer,Unknown,70,Yes,7
+259,Medium,Raff,Waycott,Male,66,60-69,VIC,3977,94694 Eagle Crest Terrace,Affluent Customer,Manufacturing,70,Yes,7
+259,Medium,Rodrique,Vernon,Male,39,30-39,VIC,3174,5864 Mcbride Trail,Affluent Customer,Manufacturing,70,No,8
+276,Medium,Morly,Genery,Male,47,40-49,NSW,2113,14 Mccormick Park,Mass Customer,Property,69,No,11
+276,Medium,Romonda,Hallt,Female,57,50-59,NSW,2480,703 Ludington Plaza,Affluent Customer,Unknown,69,No,4
+276,Medium,Nils,Champion,Male,33,30-39,NSW,2750,261 Holy Cross Park,Affluent Customer,Retail,69,No,9
+276,Medium,Willard,Booton,Male,79,70+,NSW,2121,05 Ronald Regan Alley,High Net Worth,Health,69,Yes,9
+276,Medium,Meade,Bampton,Male,35,30-39,NSW,2090,7870 Stuart Crossing,High Net Worth,Health,69,No,7
+276,Medium,Rosmunda,Duxbarry,Female,21,Under 30,QLD,4208,989 Graedel Terrace,Affluent Customer,Property,69,Yes,11
+276,Medium,Rikki,Chaffey,Male,72,70+,QLD,4127,9 Spohn Way,Mass Customer,Manufacturing,69,No,1
+276,Medium,Kelsey,Hatt,Female,51,50-59,VIC,3930,309 Maple Wood Pass,High Net Worth,Financial Services,69,No,6
+284,Medium,Biddie,Gorce,Female,29,Under 30,NSW,2795,2116 Continental Terrace,Mass Customer,Financial Services,68,Yes,7
+284,Medium,Bevvy,Openshaw,Female,42,40-49,NSW,2318,902 Westend Lane,Affluent Customer,Unknown,68,Yes,3
+284,Medium,Angie,Tansley,Male,67,60-69,NSW,2444,8 Cardinal Junction,Mass Customer,Manufacturing,68,No,7
+284,Medium,Anson,Dearnaly,Male,20,Under 30,NSW,2103,6060 Veith Crossing,Affluent Customer,Health,68,Yes,11
+284,Medium,Arman,Yakubov,Male,40,40-49,NSW,2323,11121 Jackson Crossing,High Net Worth,Property,68,Yes,4
+284,Medium,Sinclair,Wark,Male,43,40-49,NSW,2134,44 Thompson Center,Mass Customer,Financial Services,68,Yes,9
+284,Medium,George,Jose,Male,57,50-59,QLD,4680,535 Corben Point,High Net Worth,Retail,68,Yes,4
+284,Medium,Fancie,Woofendell,Female,51,50-59,QLD,4212,8 Crowley Center,Mass Customer,Health,68,Yes,7
+284,Medium,Eustacia,Dornan,Female,32,30-39,VIC,3806,1190 Hanson Street,Mass Customer,Property,68,No,9
+284,Medium,Giorgi,O'Shirine,Male,36,30-39,VIC,3934,6 Novick Alley,Mass Customer,Retail,68,Yes,8
+294,Medium,Brigitte,Whellams,Female,44,40-49,NSW,2766,77785 Veith Lane,Mass Customer,Unknown,67,Yes,8
+294,Medium,Allsun,Biner,Female,20,Under 30,NSW,2641,9 Walton Way,Mass Customer,Financial Services,67,Yes,2
+294,Medium,Padriac,Collacombe,Male,50,50-59,NSW,2090,76 Mendota Park,Affluent Customer,Health,67,No,10
+294,Medium,Otes,Elegood,Male,77,70+,NSW,2226,2632 Del Mar Point,High Net Worth,Financial Services,67,No,11
+294,Medium,Toma,Woolforde,Female,25,Under 30,NSW,2092,76 Melody Avenue,Mass Customer,Financial Services,67,Yes,12
+294,Medium,Piper,Issacov,Female,78,70+,NSW,2088,52201 Tony Avenue,Affluent Customer,Health,67,Yes,9
+294,Medium,Claudell,Rounsefell,Male,24,Under 30,QLD,4217,61416 Karstens Place,Affluent Customer,Financial Services,67,No,5
+294,Medium,Deana,Canton,Female,43,40-49,QLD,4301,92 Ludington Street,Mass Customer,Property,67,Yes,3
+294,Medium,Keenan,Moriarty,Male,23,Under 30,QLD,4075,077 Hansons Point,Mass Customer,Financial Services,67,Yes,8
+294,Medium,Jeno,Strafford,Male,76,70+,QLD,4170,891 Sachtjen Hill,High Net Worth,Financial Services,67,No,9
+294,Medium,Philbert,Bangs,Male,51,50-59,QLD,4500,02643 Moose Court,Mass Customer,IT,67,Yes,7
+294,Medium,Sandor,Stirland,Male,36,30-39,VIC,3235,48578 Farmco Park,High Net Worth,Manufacturing,67,No,10
+294,Medium,Leese,Huckleby,Female,40,40-49,VIC,3777,73 Riverside Trail,High Net Worth,Manufacturing,67,Yes,7
+294,Medium,Diane,Furman,Female,24,Under 30,VIC,3013,6660 Riverside Circle,Affluent Customer,Manufacturing,67,Yes,9
+308,Medium,Collete,Dory,Female,27,Under 30,NSW,2210,8625 Dakota Plaza,High Net Worth,Unknown,66,No,9
+308,Medium,Kort,Disley,Male,38,30-39,NSW,2160,76 Donald Trail,Mass Customer,Health,66,Yes,9
+308,Medium,Kirsteni,Gritskov,Female,19,Under 30,NSW,2560,743 Stuart Terrace,Mass Customer,Unknown,66,No,7
+308,Medium,Winn,Wells,Male,23,Under 30,NSW,2230,544 Pawling Road,Affluent Customer,Manufacturing,66,No,10
+308,Medium,Leonora,Swetenham,Female,50,50-59,NSW,2026,660 Hallows Place,Mass Customer,IT,66,Yes,10
+308,Medium,Briano,Janowski,Male,23,Under 30,NSW,2066,3259 Eagan Parkway,Mass Customer,Unknown,66,No,8
+308,Medium,Leeland,Unknown,Male,60,60-69,QLD,4122,9 Stephen Center,High Net Worth,Telecommunications,66,No,4
+308,Medium,Rebeca,Aggas,Female,64,60-69,VIC,3818,7026 Katie Lane,Affluent Customer,Health,66,No,1
+316,Medium,Odilia,Quick,Female,79,70+,NSW,2222,1550 Russell Way,Affluent Customer,Manufacturing,65,Yes,11
+316,Medium,Elvira,Kurten,Female,44,40-49,NSW,2471,65 Ridge Oak Court,High Net Worth,Financial Services,65,No,3
+316,Medium,Alexa,Dillet,Female,73,70+,NSW,2261,84650 Novick Point,Affluent Customer,Entertainment,65,No,7
+316,Medium,Hilliard,Dullard,Male,63,60-69,NSW,2163,37919 Old Gate Park,Mass Customer,Manufacturing,65,No,8
+316,Medium,Brook,Eade,Female,60,60-69,NSW,2330,58 Meadow Valley Court,Mass Customer,Retail,65,Yes,5
+316,Medium,Nicol,Swinford,Male,41,40-49,QLD,4157,976 Roxbury Alley,High Net Worth,Property,65,No,7
+316,Medium,Maury,Galego,Male,25,Under 30,VIC,3032,370 Division Junction,High Net Worth,Health,65,Yes,10
+316,Medium,Callean,Wass,Male,29,Under 30,VIC,3073,0593 Stoughton Center,Affluent Customer,Financial Services,65,No,8
+316,Medium,Ogdan,Blenkinship,Male,66,60-69,VIC,3429,21712 Texas Court,Mass Customer,Health,65,Yes,5
+325,Medium,Antonin,Britt,Male,24,Under 30,NSW,2160,011 Northland Trail,Affluent Customer,Manufacturing,64,Yes,9
+325,Medium,Rollo,Louedey,Male,71,70+,NSW,2089,7 Cascade Park,Affluent Customer,Telecommunications,64,Yes,9
+325,Medium,Berenice,Kaesmakers,Female,23,Under 30,NSW,2145,563 Waywood Park,Mass Customer,Retail,64,No,9
+325,Medium,Alta,Pithcock,Female,18,Under 30,NSW,2141,57568 Northview Junction,Mass Customer,Financial Services,64,No,7
+325,Medium,Erminie,Rabidge,Female,35,30-39,NSW,2170,1969 Melody Lane,High Net Worth,Manufacturing,64,No,8
+325,Medium,Carr,Hopkynson,Male,46,40-49,NSW,2318,5990 Fairfield Pass,Affluent Customer,Manufacturing,64,No,6
+325,Medium,Vyky,Pegg,Female,74,70+,NSW,2322,31854 Anniversary Terrace,Mass Customer,Manufacturing,64,Yes,7
+325,Medium,Lucine,Stutt,Female,38,30-39,QLD,4814,207 Annamark Plaza,Affluent Customer,Manufacturing,64,Yes,1
+325,Medium,Whittaker,Unknown,Male,51,50-59,VIC,3156,683 Florence Way,Mass Customer,Unknown,64,Yes,5
+325,Medium,Flossy,Concannon,Female,37,30-39,VIC,3919,802 Mallory Park,Affluent Customer,Financial Services,64,No,2
+325,Medium,Raye,Roo,Female,41,40-49,VIC,3046,1199 Express Plaza,Mass Customer,Financial Services,64,Yes,9
+325,Medium,Nil,Shirer,Male,20,Under 30,VIC,3013,4793 Mcbride Pass,Mass Customer,Entertainment,64,Yes,8
+325,Medium,Ashlen,Willbond,Female,33,30-39,VIC,3934,723 Grayhawk Way,High Net Worth,Health,64,No,8
+338,Medium,Alfi,Sabbins,Female,58,50-59,NSW,2344,763 Ridgeway Place,High Net Worth,Financial Services,63,Yes,3
+338,Medium,Chaim,Kingdon,Male,21,Under 30,NSW,2097,42590 Bellgrove Court,Affluent Customer,Financial Services,63,Yes,9
+338,Medium,Francisca,Pottage,Female,60,60-69,NSW,2177,8600 Forster Lane,Mass Customer,IT,63,No,9
+338,Medium,Karrah,Howell,Female,61,60-69,NSW,2566,4897 Melody Road,Mass Customer,Manufacturing,63,No,9
+338,Medium,Cicily,Hast,Female,46,40-49,NSW,2478,955 Burning Wood Way,Affluent Customer,Health,63,Yes,3
+338,Medium,Shanon,Rolfe,Female,76,70+,NSW,2530,10 Cottonwood Point,High Net Worth,Retail,63,No,7
+338,Medium,Brigg,Himsworth,Male,44,40-49,QLD,4570,771 Union Crossing,Mass Customer,Telecommunications,63,Yes,6
+338,Medium,Amby,Bodega,Male,49,40-49,VIC,3810,669 Declaration Street,Affluent Customer,Unknown,63,Yes,6
+346,Medium,Sharron,Claibourn,Female,37,30-39,NSW,2280,555 Hermina Avenue,High Net Worth,Financial Services,62,Yes,8
+346,Medium,Gretna,Thredder,Female,51,50-59,NSW,2203,1607 Westridge Drive,Mass Customer,Unknown,62,No,11
+346,Medium,Vitia,Axtens,Female,72,70+,NSW,2011,42681 Carey Alley,Mass Customer,Financial Services,62,Yes,10
+346,Medium,Clotilda,Southers,Female,18,Under 30,NSW,2323,42 Donald Hill,Mass Customer,Financial Services,62,Yes,4
+346,Medium,Farlie,Brookz,Male,54,50-59,NSW,2070,6692 Independence Way,Mass Customer,Health,62,Yes,12
+346,Medium,Kellyann,Adshad,Female,77,70+,NSW,2161,29 Tennyson Alley,Mass Customer,Unknown,62,Yes,9
+346,Medium,Meridith,Urwin,Female,20,Under 30,NSW,2444,535 Graedel Circle,High Net Worth,Health,62,Yes,7
+346,Medium,Alick,Baise,Male,19,Under 30,NSW,2747,096 Gateway Road,Mass Customer,Health,62,Yes,8
+346,Medium,Taylor,Steuhlmeyer,Male,18,Under 30,QLD,4017,64 Mcguire Trail,Affluent Customer,Financial Services,62,Yes,8
+346,Medium,Gunner,Petti,Male,18,Under 30,QLD,4036,29778 Mendota Drive,High Net Worth,Financial Services,62,Yes,5
+346,Medium,Jacobo,Mucklow,Male,65,60-69,VIC,3122,5512 Ronald Regan Hill,High Net Worth,Financial Services,62,Yes,8
+346,Medium,Dwain,Hatch,Male,23,Under 30,VIC,3028,5 Hovde Lane,Affluent Customer,Health,62,No,8
+346,Medium,Blondell,Dibdall,Female,50,50-59,VIC,3048,34 Bunting Pass,Mass Customer,Unknown,62,No,4
+359,Medium,Archibald,Blessed,Male,48,40-49,NSW,2016,7795 Memorial Drive,Mass Customer,Financial Services,61,Yes,11
+359,Medium,Seamus,Cains,Male,28,Under 30,NSW,2305,4882 Dakota Center,High Net Worth,Manufacturing,61,No,8
+359,Medium,Matias,Melloi,Male,40,40-49,NSW,2155,1507 Schlimgen Trail,Affluent Customer,Retail,61,No,10
+359,Medium,Nanni,Girodias,Female,58,50-59,NSW,2161,74 Shopko Pass,High Net Worth,Retail,61,No,9
+359,Medium,Carroll,Schlagman,Female,66,60-69,NSW,2099,15 Fisk Road,Affluent Customer,Health,61,No,9
+359,Medium,Marcelia,Monkleigh,Female,24,Under 30,QLD,4051,610 Swallow Street,Mass Customer,Manufacturing,61,Yes,6
+359,Medium,Maddalena,Hencke,Female,65,60-69,QLD,4170,64037 Swallow Crossing,High Net Worth,Unknown,61,No,5
+359,Medium,Dulce,Bradwell,Female,60,60-69,QLD,4159,30 Lukken Point,Mass Customer,Manufacturing,61,No,9
+359,Medium,Kit,Easdon,Male,39,30-39,VIC,3156,3 Roth Junction,Affluent Customer,Property,61,No,8
+359,Medium,Hilario,McCulloch,Male,31,30-39,VIC,3051,799 Luster Road,Mass Customer,Retail,61,No,8
+359,Medium,Claudetta,Ricciardiello,Female,43,40-49,VIC,3181,31 Schurz Parkway,Mass Customer,Financial Services,61,Yes,8
+370,Medium,Olag,Unknown,Male,27,Under 30,NSW,2032,0484 North Avenue,Mass Customer,Telecommunications,60,No,11
+370,Medium,Shawna,Hinrichsen,Female,48,40-49,NSW,2326,57343 Eagan Avenue,Affluent Customer,Manufacturing,60,Yes,2
+370,Medium,Feodor,Vickers,Male,28,Under 30,NSW,2209,40809 Truax Way,Mass Customer,Financial Services,60,Yes,6
+370,Medium,Worthington,Cohane,Male,26,Under 30,NSW,2000,846 Daystar Lane,High Net Worth,Entertainment,60,No,12
+370,Medium,Charlie,Dmych,Male,67,60-69,NSW,2263,920 Cambridge Way,High Net Worth,Manufacturing,60,No,6
+370,Medium,Halette,Borsi,Female,56,50-59,NSW,2128,356 Pennsylvania Point,Affluent Customer,Health,60,Yes,9
+370,Medium,Renate,Whyte,Female,54,50-59,NSW,2620,4189 Laurel Center,High Net Worth,Health,60,Yes,7
+370,Medium,Irving,Babcock,Male,31,30-39,NSW,2705,36 Killdeer Crossing,High Net Worth,Health,60,Yes,1
+370,Medium,Ferdinand,Romanetti,Male,58,50-59,NSW,2200,2 Sloan Way,Affluent Customer,Financial Services,60,No,7
+370,Medium,Karlik,Penchen,Male,23,Under 30,QLD,4017,5 Nevada Point,Mass Customer,Retail,60,No,6
+370,Medium,Daisy,Spowart,Female,50,50-59,QLD,4570,115 Westridge Road,Affluent Customer,Health,60,Yes,3
+370,Medium,Mandie,Jeffryes,Female,36,30-39,QLD,4109,96515 Di Loreto Pass,High Net Worth,Unknown,60,No,9
+370,Medium,Augustus,Bourley,Male,36,30-39,QLD,4152,3 Hoepker Parkway,Affluent Customer,Health,60,No,10
+370,Medium,Link,Gorini,Male,43,40-49,QLD,4600,9495 Jenna Way,High Net Worth,IT,60,No,2
+370,Medium,Rosabelle,Godsmark,Female,22,Under 30,QLD,4102,4871 Caliangt Hill,Mass Customer,Unknown,60,Yes,8
+370,Medium,Jermaine,Bagshawe,Female,63,60-69,QLD,4209,260 Briar Crest Drive,Mass Customer,Property,60,Yes,6
+370,Medium,Heinrick,Shilstone,Male,39,30-39,VIC,3174,998 Gale Park,Affluent Customer,Manufacturing,60,No,8
+370,Medium,Norina,Blakeway,Female,37,30-39,VIC,3081,75813 Lawn Lane,Mass Customer,Property,60,Yes,8
+370,Medium,Marcellina,Baynton,Female,70,70+,VIC,3141,56 Comanche Terrace,Mass Customer,Financial Services,60,No,10
+370,Medium,Terrence,Dalligan,Male,19,Under 30,VIC,3200,240 Main Hill,High Net Worth,Manufacturing,60,Yes,6
+390,Medium,Kaine,Smallcombe,Male,75,70+,NSW,2072,9 Mosinee Parkway,High Net Worth,Financial Services,59,No,10
+390,Medium,Federico,Leuty,Male,39,30-39,NSW,2380,720 Menomonie Crossing,High Net Worth,Property,59,Yes,4
+390,Medium,Tiphanie,Blackader,Female,70,70+,NSW,2007,71 Stone Corner Avenue,Mass Customer,Retail,59,No,11
+390,Medium,Murial,Bulloch,Female,53,50-59,NSW,2011,391 Old Shore Lane,Mass Customer,Financial Services,59,No,6
+390,Medium,Otis,Unknown,Male,46,40-49,NSW,2075,04 Oakridge Plaza,Affluent Customer,Manufacturing,59,No,11
+390,Medium,Giralda,MacPeake,Female,76,70+,NSW,2705,6 Killdeer Way,High Net Worth,Entertainment,59,Yes,1
+390,Medium,Gleda,Howerd,Female,53,50-59,NSW,2440,481 Moulton Place,Mass Customer,IT,59,No,2
+390,Medium,Kori,Sparsholt,Female,77,70+,NSW,2171,37 Rigney Park,Mass Customer,Unknown,59,Yes,9
+390,Medium,Liane,Poizer,Female,65,60-69,NSW,2076,390 Express Plaza,High Net Worth,Property,59,No,11
+390,Medium,Joline,Skipperbottom,Female,45,40-49,NSW,2161,2 Warrior Crossing,High Net Worth,Unknown,59,No,9
+390,Medium,Esther,McOnie,Female,78,70+,NSW,2096,844 Forster Place,Mass Customer,Unknown,59,No,12
+390,Medium,Lisette,Davers,Female,77,70+,NSW,2130,504 Stuart Pass,High Net Worth,Health,59,No,11
+390,Medium,Rubia,Evetts,Female,27,Under 30,NSW,2071,64213 Miller Point,Mass Customer,Health,59,No,9
+390,Medium,Benedikta,Naptin,Female,22,Under 30,NSW,2121,345 Fieldstone Park,Mass Customer,Retail,59,Yes,11
+390,Medium,Gale,Disbrow,Female,40,40-49,VIC,3741,169 Bashford Drive,Mass Customer,Financial Services,59,Yes,7
+390,Medium,Cristen,Wiltshire,Female,56,50-59,VIC,3047,93 Judy Drive,High Net Worth,Financial Services,59,Yes,6
+390,Medium,Bryan,Jachtym,Male,43,40-49,VIC,3356,56 Moland Crossing,Mass Customer,Manufacturing,59,Yes,3
+407,Medium,Dorothy,Barnardo,Female,34,30-39,NSW,2168,9630 Cottonwood Avenue,High Net Worth,Retail,58,No,8
+407,Medium,Marilin,Frome,Female,42,40-49,NSW,2219,52 Bobwhite Court,Mass Customer,IT,58,Yes,9
+407,Medium,Truman,Arlett,Male,59,50-59,NSW,2477,3 Spohn Circle,High Net Worth,Manufacturing,58,Yes,5
+407,Medium,Ilise,Clissold,Female,30,30-39,NSW,2153,659 Comanche Plaza,High Net Worth,Entertainment,58,No,10
+407,Medium,Mitchell,MacCague,Male,38,30-39,VIC,3190,240 Acker Avenue,Mass Customer,Manufacturing,58,No,8
+407,Medium,Gardie,Crellim,Male,42,40-49,VIC,3161,564 Forest Dale Avenue,High Net Worth,Manufacturing,58,No,12
+407,Medium,Agnella,Capener,Female,48,40-49,VIC,3977,49185 Derek Circle,High Net Worth,Health,58,No,6
+407,Medium,Andrew,Froment,Male,40,40-49,VIC,3860,78 Bluestem Road,High Net Worth,Retail,58,No,2
+407,Medium,Thorvald,Duckerin,Male,22,Under 30,VIC,3021,4 Pine View Junction,Affluent Customer,Manufacturing,58,Yes,8
+416,Medium,Alexander,Broadbent,Male,20,Under 30,NSW,2209,265 Stephen Trail,Mass Customer,Unknown,57,No,10
+416,Medium,Lanie,Cobbold,Male,39,30-39,NSW,2323,936 Porter Lane,Mass Customer,Unknown,57,Yes,5
+416,Medium,Marc,Keunemann,Male,45,40-49,NSW,2747,283 Golf View Lane,Affluent Customer,Health,57,Yes,8
+416,Medium,Paulina,Iannuzzelli,Female,61,60-69,NSW,2118,097 Hollow Ridge Alley,Mass Customer,Manufacturing,57,No,11
+416,Medium,Ferdy,Hornung,Male,43,40-49,QLD,4506,0686 Hallows Trail,High Net Worth,Entertainment,57,No,3
+416,Medium,Barnebas,Apfel,Male,21,Under 30,QLD,4000,05475 Elgar Place,Affluent Customer,Manufacturing,57,Yes,6
+416,Medium,Giulia,Hazart,Female,39,30-39,QLD,4218,81 Donald Parkway,Mass Customer,Unknown,57,No,11
+416,Medium,Art,Shardlow,Male,54,50-59,QLD,4350,7 Clemons Circle,Mass Customer,Agriculture,57,Yes,2
+416,Medium,Roman,Eastwood,Male,48,40-49,VIC,3004,8957 Anhalt Alley,Affluent Customer,Manufacturing,57,Yes,4
+416,Medium,Dennis,Varnham,Male,64,60-69,VIC,3350,6455 Mayfield Street,Affluent Customer,Entertainment,57,No,3
+416,Medium,Jammal,Devenny,Male,18,Under 30,VIC,3152,18 Sage Plaza,High Net Worth,Retail,57,No,9
+416,Medium,Karoly,Burgoine,Male,70,70+,VIC,3012,18 Morning Circle,High Net Worth,Health,57,Yes,2
+416,Medium,Shay,Briand,Male,61,60-69,VIC,3844,1 Mandrake Way,Mass Customer,IT,57,Yes,1
+416,Medium,Dru,Crellim,Female,54,50-59,VIC,3030,90 Morningstar Drive,Mass Customer,Unknown,57,No,7
+430,Medium,Alleen,Eaken,Female,79,70+,NSW,2089,343 Lakewood Center,Mass Customer,Unknown,56,No,12
+430,Medium,Linette,Boman,Female,68,60-69,NSW,2076,7 Michigan Hill,Affluent Customer,Unknown,56,No,11
+430,Medium,Erasmus,Olenchenko,Male,52,50-59,NSW,2484,415 Rockefeller Trail,Mass Customer,Property,56,Yes,7
+430,Medium,Sula,Thomann,Female,28,Under 30,NSW,2160,7 Dayton Circle,Mass Customer,Unknown,56,No,9
+430,Medium,Ivy,Farr,Female,44,40-49,NSW,2120,08470 Kingsford Lane,High Net Worth,IT,56,No,11
+430,Medium,Beverly,Domnick,Female,79,70+,NSW,2232,8 Burning Wood Junction,Mass Customer,IT,56,No,10
+430,Medium,Sylas,Duffill,Male,62,60-69,NSW,2010,21875 Grover Drive,Mass Customer,Property,56,Yes,9
+430,Medium,Gina,Mallon,Female,23,Under 30,QLD,4670,13025 Johnson Plaza,Mass Customer,Health,56,No,2
+430,Medium,Paten,Cayet,Male,22,Under 30,VIC,3850,1398 Burning Wood Way,Affluent Customer,Manufacturing,56,Yes,1
+430,Medium,Gannie,Bargh,Male,62,60-69,VIC,3201,1832 Burning Wood Place,Mass Customer,Unknown,56,Yes,7
+430,Medium,Dawn,Pyffe,Female,52,50-59,VIC,3155,734 Veith Way,Mass Customer,Retail,56,No,8
+430,Medium,Teodor,Mullinder,Male,55,50-59,VIC,3216,43 Pond Junction,High Net Worth,Manufacturing,56,No,5
+442,Medium,Robert,Corkill,Male,41,40-49,NSW,2227,5612 Toban Point,Mass Customer,Health,55,No,10
+442,Medium,Franklin,Wohler,Male,79,70+,NSW,2250,6966 Delladonna Street,Mass Customer,Health,55,Yes,8
+442,Medium,Claudette,Renackowna,Female,21,Under 30,NSW,2148,0800 Dahle Alley,Mass Customer,Manufacturing,55,No,8
+442,Medium,Jim,Haddrell,Male,62,60-69,NSW,2358,53 Dryden Trail,Mass Customer,Financial Services,55,No,3
+442,Medium,Gabey,Kennicott,Female,59,50-59,NSW,2322,8 Fordem Place,Affluent Customer,Financial Services,55,No,6
+442,Medium,Juliana,Mitchenson,Female,28,Under 30,QLD,4350,74 Russell Terrace,Mass Customer,Manufacturing,55,Yes,4
+442,Medium,Charlena,Berney,Female,51,50-59,QLD,4207,496 Logan Center,High Net Worth,Manufacturing,55,Yes,4
+442,Medium,Griswold,Kelsall,Male,24,Under 30,VIC,3805,74127 Blaine Point,High Net Worth,Health,55,Yes,7
+442,Medium,Reinaldos,Simmig,Male,62,60-69,VIC,3147,6112 Mariners Cove Park,High Net Worth,Manufacturing,55,No,10
+451,Medium,Tanya,Kiefer,Female,25,Under 30,NSW,2146,4 Warner Park,High Net Worth,Telecommunications,54,No,9
+451,Medium,Wyn,Saynor,Male,53,50-59,NSW,2099,5 Briar Crest Road,High Net Worth,Financial Services,54,No,9
+451,Medium,Estevan,Eastment,Male,75,70+,NSW,2019,61926 Tomscot Hill,Mass Customer,Health,54,Yes,8
+451,Medium,Calida,Schaben,Female,48,40-49,NSW,2199,1861 Chive Court,Mass Customer,Unknown,54,Yes,9
+451,Medium,Reinald,Bembrigg,Male,64,60-69,NSW,2770,858 Portage Hill,Affluent Customer,Financial Services,54,No,7
+451,Medium,Rozamond,Riha,Female,33,30-39,QLD,4078,76 Bartelt Center,Affluent Customer,Manufacturing,54,Yes,7
+451,Medium,Feodor,Englishby,Male,56,50-59,VIC,3201,24695 Boyd Road,Mass Customer,Health,54,No,5
+451,Medium,Ian,Rabat,Male,42,40-49,VIC,3204,3 Loeprich Point,Affluent Customer,Financial Services,54,No,11
+451,Medium,Garwin,Nurden,Male,59,50-59,VIC,3142,0 Union Parkway,High Net Worth,Property,54,Yes,11
+460,Medium,Sumner,Carrivick,Male,22,Under 30,NSW,2097,5 4th Center,Mass Customer,Manufacturing,53,No,12
+460,Medium,Deborah,Petrovsky,Female,74,70+,NSW,2011,036 Redwing Street,Mass Customer,Property,53,No,7
+460,Medium,Bastien,Ibbeson,Male,41,40-49,NSW,2487,43094 Kedzie Pass,Mass Customer,IT,53,No,5
+460,Medium,Karol,Salthouse,Female,49,40-49,NSW,2570,10236 Mifflin Avenue,Mass Customer,Financial Services,53,Yes,8
+460,Medium,Andriana,Gosnoll,Female,53,50-59,NSW,2291,900 Brown Junction,Mass Customer,Manufacturing,53,No,10
+460,Medium,Dolley,Starmont,Female,40,40-49,QLD,4129,4252 Dovetail Pass,Affluent Customer,Manufacturing,53,No,6
+460,Medium,Lincoln,Boler,Male,41,40-49,VIC,3207,5 Summer Ridge Court,Affluent Customer,Unknown,53,No,8
+460,Medium,Debby,Balmadier,Female,25,Under 30,VIC,3216,738 Spaight Drive,Affluent Customer,Financial Services,53,Yes,8
+468,Medium,Corinna,Suggey,Female,51,50-59,NSW,2761,938 Ilene Road,Affluent Customer,Unknown,52,No,8
+468,Medium,Martelle,Tuppeny,Female,36,30-39,NSW,2226,261 Grayhawk Way,Mass Customer,Manufacturing,52,No,10
+468,Medium,Gothart,Artus,Male,39,30-39,NSW,2117,21824 Northridge Alley,Mass Customer,Health,52,Yes,10
+468,Medium,Guenna,Filisov,Female,48,40-49,NSW,2154,43 Stoughton Drive,High Net Worth,Manufacturing,52,No,9
+468,Medium,Cecil,Gant,Male,41,40-49,NSW,2145,22435 Barnett Court,High Net Worth,Unknown,52,Yes,8
+468,Medium,Lesley,Garey,Male,23,Under 30,NSW,2226,924 Lindbergh Court,Mass Customer,Telecommunications,52,No,9
+468,Medium,Zebulen,Emtage,Male,54,50-59,QLD,4352,44 Ronald Regan Parkway,High Net Worth,Unknown,52,Yes,7
+475,Medium,Bambi,Cogger,Female,27,Under 30,NSW,2560,28970 Monument Lane,Affluent Customer,Retail,51,Yes,7
+475,Medium,Omero,McDonand,Male,65,60-69,NSW,2066,48 Shoshone Park,Mass Customer,Manufacturing,51,No,9
+475,Medium,Ottilie,Wanless,Female,77,70+,NSW,2720,2 David Pass,Affluent Customer,Unknown,51,No,4
+475,Medium,Wheeler,Godsil,Male,24,Under 30,NSW,2147,7 Spaight Drive,Affluent Customer,Manufacturing,51,Yes,9
+475,Medium,Karney,Burstow,Male,45,40-49,NSW,2031,4011 Prairieview Court,Mass Customer,Property,51,Yes,12
+475,Medium,Francklin,Cross,Male,36,30-39,NSW,2231,24593 Jackson Parkway,Mass Customer,Property,51,Yes,10
+475,Medium,Giffie,Offill,Male,24,Under 30,QLD,4740,89 Riverside Court,Affluent Customer,Telecommunications,51,No,3
+475,Medium,Leighton,Firbanks,Male,44,40-49,QLD,4178,7234 Sycamore Pass,Affluent Customer,Retail,51,No,3
+475,Medium,Marylou,Kirkup,Female,45,40-49,VIC,3196,76733 Sunbrook Terrace,Mass Customer,Unknown,51,No,9
+475,Medium,Madella,Marquiss,Female,41,40-49,VIC,3175,0 Larry Park,Affluent Customer,Unknown,51,No,8
+485,Medium,Duff,Karlowicz,Male,45,40-49,NSW,2200,717 West Drive,Mass Customer,Manufacturing,50,Yes,10
+485,Medium,Rosalinde,Cubuzzi,Female,20,Under 30,NSW,2444,6 Lotheville Trail,Mass Customer,Unknown,50,No,7
+485,Medium,Danny,Bodle,Male,74,70+,NSW,2007,68 Anthes Park,Mass Customer,Manufacturing,50,Yes,9
+485,Medium,Griffith,Escot,Male,71,70+,QLD,4116,94 Manitowish Court,Mass Customer,IT,50,Yes,3
+485,Medium,Ceciley,Harg,Female,27,Under 30,QLD,4172,409 Starling Lane,Mass Customer,Retail,50,Yes,7
+485,Medium,Lillis,Eshmade,Female,43,40-49,QLD,4304,46057 Harbort Hill,Mass Customer,Financial Services,50,Yes,2
+485,Medium,Dominick,Asher,Male,55,50-59,VIC,3804,7307 Lake View Crossing,Affluent Customer,Health,50,Yes,9
+485,Medium,Morton,Petkens,Male,27,Under 30,VIC,3012,385 Montana Place,High Net Worth,Manufacturing,50,Yes,1
+485,Medium,Arty,Fontelles,Male,23,Under 30,VIC,3197,7872 South Junction,High Net Worth,IT,50,No,4
+485,Medium,Shane,Diss,Female,37,30-39,VIC,3198,22 Shelley Plaza,High Net Worth,Financial Services,50,Yes,8
+485,Medium,Babara,Sissel,Female,43,40-49,VIC,3169,5 Ohio Road,Mass Customer,IT,50,Yes,10
+496,Medium,Ossie,Midden,Male,67,60-69,NSW,2479,4915 Debra Center,Mass Customer,Manufacturing,49,Yes,9
+496,Medium,Aleece,Feige,Female,42,40-49,NSW,2141,2030 Anderson Lane,Mass Customer,Manufacturing,49,No,10
+496,Medium,Ellsworth,Andrieux,Male,46,40-49,QLD,4036,08912 Carberry Place,Affluent Customer,Financial Services,49,Yes,7
+496,Medium,Beverlee,Ungerechts,Female,44,40-49,QLD,4020,602 Toban Center,Mass Customer,Manufacturing,49,No,7
+496,Medium,Glory,Chilcott,Female,78,70+,QLD,4165,4286 Rowland Circle,High Net Worth,Telecommunications,49,No,5
+496,Medium,Eleonora,Wiszniewski,Female,37,30-39,QLD,4740,6227 Quincy Terrace,Affluent Customer,Financial Services,49,No,2
+496,Medium,Delly,Sunman,Female,58,50-59,VIC,3206,652 Fuller Terrace,Mass Customer,Retail,49,No,12
+496,Medium,Charmain,Styles,Female,52,50-59,VIC,3029,423 Holy Cross Lane,High Net Worth,Property,49,Yes,7
+504,Medium,Sean,O'Loughlin,Male,56,50-59,NSW,2576,83 Old Gate Point,High Net Worth,Manufacturing,48,Yes,10
+504,Medium,Philbert,Raraty,Male,61,60-69,NSW,2177,10 Dexter Park,Mass Customer,Manufacturing,48,No,9
+504,Medium,Justinn,Haruard,Female,59,50-59,NSW,2035,00 Judy Terrace,High Net Worth,Health,48,No,12
+504,Medium,Micheil,Fleote,Male,42,40-49,NSW,2093,174 Lotheville Crossing,High Net Worth,Manufacturing,48,No,9
+504,Medium,Arleen,Casbolt,Female,42,40-49,QLD,4817,41042 Lotheville Crossing,Affluent Customer,Financial Services,48,Yes,1
+504,Medium,Abigale,Sives,Female,54,50-59,QLD,4207,2 Glendale Center,Affluent Customer,Health,48,Yes,4
+504,Medium,Wendye,Kleinplatz,Female,21,Under 30,QLD,4132,01 Reindahl Circle,Affluent Customer,Manufacturing,48,No,3
+504,Medium,Wheeler,Winward,Male,18,Under 30,VIC,3216,3 Golden Leaf Point,Mass Customer,Manufacturing,48,No,8
+504,Medium,Fey,Unknown,Female,60,60-69,VIC,3147,77 Paget Park,High Net Worth,Health,48,Yes,12
+504,Medium,Raleigh,Pont,Male,53,50-59,VIC,3139,7650 Gulseth Parkway,Mass Customer,Entertainment,48,No,7
+504,Medium,Nilson,Wiggam,Male,21,Under 30,VIC,3049,8845 Spaight Way,Mass Customer,Financial Services,48,No,6
+515,Medium,Lorrie,Antonelli,Male,34,30-39,NSW,2257,06936 Bobwhite Circle,High Net Worth,Financial Services,47,Yes,7
+515,Medium,Ermentrude,Heindle,Female,48,40-49,NSW,2226,307 Knutson Center,Mass Customer,Agriculture,47,No,10
+515,Medium,Glyn,Unknown,Male,72,70+,NSW,2300,67 Bluejay Plaza,Affluent Customer,Manufacturing,47,Yes,9
+515,Medium,Craggie,Dering,Male,65,60-69,NSW,2125,11 Paget Road,Mass Customer,Financial Services,47,No,10
+515,Medium,Sada,Dowyer,Female,19,Under 30,NSW,2090,4 Meadow Ridge Place,High Net Worth,Unknown,47,Yes,10
+515,Medium,Cordi,Thornton,Female,44,40-49,NSW,2028,2978 Mccormick Center,Mass Customer,Telecommunications,47,No,10
+515,Medium,Mariette,Unknown,Female,61,60-69,NSW,2049,770 Farmco Point,Affluent Customer,Property,47,Yes,11
+515,Medium,Dylan,Stranio,Male,64,60-69,NSW,2170,3662 Beilfuss Lane,High Net Worth,Manufacturing,47,Yes,8
+515,Medium,Nichols,Devinn,Male,38,30-39,NSW,2071,5280 Waxwing Point,Affluent Customer,Unknown,47,No,12
+515,Medium,Donica,Humby,Female,50,50-59,NSW,2101,488 Briar Crest Court,Mass Customer,Financial Services,47,No,12
+515,Medium,Rickert,Brasted,Male,58,50-59,NSW,2145,20 Hoffman Park,Mass Customer,Health,47,No,9
+515,Medium,Miran,Runchman,Female,42,40-49,QLD,4304,6634 Old Gate Parkway,Mass Customer,Retail,47,No,3
+515,Medium,Sile,Zappel,Female,59,50-59,QLD,4018,44350 Buell Alley,High Net Worth,IT,47,No,6
+515,Medium,Amara,Clow,Female,51,50-59,VIC,3101,99376 Namekagon Street,Mass Customer,Financial Services,47,Yes,12
+515,Medium,Kathe,Oller,Female,58,50-59,VIC,3029,817 Loftsgordon Road,Mass Customer,Manufacturing,47,Yes,4
+530,Medium,Maribeth,Stivani,Female,63,60-69,NSW,2430,945 Bobwhite Court,Mass Customer,Financial Services,46,No,8
+530,Medium,Ahmed,Pickthorne,Male,58,50-59,NSW,2147,50 American Street,High Net Worth,Unknown,46,Yes,9
+530,Medium,Freddi,Litherborough,Female,28,Under 30,NSW,2460,7873 Meadow Vale Plaza,Mass Customer,Financial Services,46,No,3
+530,Medium,Chico,Dye,Male,23,Under 30,NSW,2526,168 Schlimgen Center,High Net Worth,Manufacturing,46,No,9
+530,Medium,Elvin,Trayhorn,Male,24,Under 30,NSW,2231,79 Sheridan Point,High Net Worth,Financial Services,46,No,10
+530,Medium,Brod,Attrey,Male,51,50-59,NSW,2194,180 Lakewood Park,Mass Customer,Unknown,46,Yes,8
+530,Medium,Porter,Buckenhill,Male,63,60-69,QLD,4124,376 Talmadge Street,High Net Worth,Manufacturing,46,Yes,7
+530,Medium,Adolpho,Bellerby,Male,73,70+,QLD,4305,2763 Buhler Circle,High Net Worth,Financial Services,46,Yes,4
+530,Medium,Heall,Andrioli,Male,76,70+,QLD,4133,370 Eastwood Road,Affluent Customer,IT,46,Yes,5
+530,Medium,Ashleigh,Unknown,Female,21,Under 30,VIC,3204,922 Utah Avenue,Mass Customer,Unknown,46,Yes,12
+530,Medium,Dorolice,Osmon,Female,56,50-59,VIC,3046,602 Clove Center,Affluent Customer,Financial Services,46,No,6
+530,Medium,Gerta,Porrett,Female,58,50-59,VIC,3250,074 Badeau Crossing,High Net Worth,Health,46,No,2
+542,Medium,Frederik,Milan,Male,20,Under 30,NSW,2546,56 Riverside Street,Mass Customer,Health,45,No,5
+542,Medium,Loleta,Aberdalgy,Female,36,30-39,NSW,2287,99 Westend Court,Mass Customer,Health,45,No,6
+542,Medium,Kaylyn,Jakaway,Female,37,30-39,NSW,2290,67 Heath Circle,Affluent Customer,Health,45,No,8
+542,Medium,Maurine,Clee,Female,37,30-39,NSW,2042,6 Maple Plaza,High Net Worth,Property,45,Yes,10
+542,Medium,Sheilakathryn,Huff,Female,59,50-59,NSW,2477,04 Miller Drive,High Net Worth,Unknown,45,Yes,6
+542,Medium,Bertrando,Carass,Male,61,60-69,NSW,2565,1 Quincy Road,Mass Customer,Property,45,No,5
+542,Medium,Caitrin,Critten,Female,44,40-49,QLD,4113,25 Lakeland Point,Mass Customer,Manufacturing,45,Yes,7
+542,Medium,Nixie,Shoesmith,Female,61,60-69,QLD,4516,77608 Donald Center,Affluent Customer,Retail,45,No,6
+542,Medium,Rhona,De Freyne,Female,57,50-59,VIC,3056,11184 East Drive,High Net Worth,Health,45,No,10
+542,Medium,Trudie,Phinnessy,Female,57,50-59,VIC,3030,077 Dennis Lane,Mass Customer,Financial Services,45,Yes,9
+552,Medium,Gaston,Dallaghan,Male,24,Under 30,NSW,2783,656 Fuller Street,Mass Customer,Financial Services,44,Yes,7
+552,Medium,Leonid,Dorricott,Male,24,Under 30,NSW,2448,02 Hoffman Road,Affluent Customer,Unknown,44,No,3
+552,Medium,Bailey,Bereford,Male,67,60-69,NSW,2444,36 Golf Course Circle,Affluent Customer,Agriculture,44,Yes,6
+552,Medium,Lynnell,Shoesmith,Female,36,30-39,NSW,2560,5331 Ilene Parkway,High Net Worth,Health,44,Yes,8
+552,Medium,Muffin,Bhar,Male,51,50-59,NSW,2448,15 Weeping Birch Crossing,Affluent Customer,Unknown,44,No,4
+552,Medium,Chryste,Oddboy,Female,29,Under 30,NSW,2320,2115 Maryland Alley,High Net Worth,Manufacturing,44,Yes,9
+552,Medium,Lolly,Prewer,Female,20,Under 30,NSW,2620,694 Coolidge Center,Mass Customer,Health,44,No,7
+552,Medium,Ludvig,Andren,Male,76,70+,QLD,4306,578 Waywood Circle,High Net Worth,Unknown,44,Yes,5
+552,Medium,Rosemonde,Cartwight,Female,65,60-69,QLD,4605,518 Paget Hill,Mass Customer,Retail,44,Yes,1
+552,Medium,Suzy,Bussens,Female,44,40-49,QLD,4102,25 Oneill Alley,Mass Customer,Financial Services,44,No,9
+552,Medium,Garik,Whitwell,Male,62,60-69,VIC,3280,04 Dexter Way,Mass Customer,Property,44,Yes,2
+552,Medium,Killian,Nettles,Male,37,30-39,VIC,3803,16 Pepper Wood Junction,Affluent Customer,Unknown,44,No,7
+552,Medium,Rochette,Haddacks,Female,21,Under 30,VIC,3020,822 Di Loreto Junction,Affluent Customer,Retail,44,Yes,8
+565,Medium,Cissiee,Pollington,Female,76,70+,NSW,2256,69710 Northfield Center,Mass Customer,Property,43,Yes,9
+565,Medium,Blondie,Unknown,Female,22,Under 30,NSW,2565,780 Norway Maple Hill,High Net Worth,Financial Services,43,No,8
+565,Medium,Osbourn,Gherardini,Male,30,30-39,NSW,2782,5 Dryden Road,High Net Worth,Unknown,43,Yes,7
+565,Medium,Damian,Renard,Male,41,40-49,NSW,2155,28 Prentice Trail,Affluent Customer,Retail,43,No,10
+565,Medium,Ricki,Padefield,Male,69,60-69,QLD,4275,860 Barby Lane,Affluent Customer,Manufacturing,43,Yes,9
+565,Medium,Tessa,Heakey,Female,46,40-49,VIC,3337,6233 Fulton Point,Mass Customer,Financial Services,43,No,6
+565,Medium,Frieda,Tavinor,Female,18,Under 30,VIC,3064,7 Mallory Lane,Affluent Customer,Unknown,43,No,6
+572,Medium,Alvira,Coulman,Female,62,60-69,NSW,2205,823 Wayridge Trail,Affluent Customer,Unknown,42,No,9
+572,Medium,Stearne,Trolley,Male,35,30-39,NSW,2137,638 Caliangt Avenue,High Net Worth,Financial Services,42,No,11
+572,Medium,Beverlee,Querree,Female,26,Under 30,NSW,2075,891 Ohio Terrace,High Net Worth,Financial Services,42,Yes,12
+572,Medium,Augie,Swallwell,Male,78,70+,NSW,2400,7 Golden Leaf Avenue,Affluent Customer,Property,42,Yes,2
+572,Medium,Demott,Mullaly,Male,35,30-39,NSW,2525,28 Hazelcrest Drive,Mass Customer,Property,42,No,8
+572,Medium,Gordon,Rewan,Male,29,Under 30,NSW,2750,91 Calypso Trail,Mass Customer,Unknown,42,No,8
+572,Medium,Rockie,MacKibbon,Male,39,30-39,NSW,2298,8 Bunker Hill Court,Mass Customer,Unknown,42,Yes,8
+572,Medium,Boothe,Hayselden,Male,77,70+,NSW,2291,33 Pond Point,Mass Customer,Health,42,Yes,10
+572,Medium,Jammie,Seldner,Female,42,40-49,NSW,2066,8 Saint Paul Junction,Mass Customer,Health,42,Yes,10
+572,Medium,Georgetta,Lovett,Female,77,70+,QLD,4405,1 Bluejay Place,Mass Customer,Retail,42,No,1
+572,Medium,Manya,Abramovici,Female,62,60-69,QLD,4214,8 Randy Park,High Net Worth,Financial Services,42,Yes,8
+572,Medium,Thorn,Stigers,Male,45,40-49,QLD,4115,6218 Delladonna Parkway,Mass Customer,Financial Services,42,No,8
+572,Medium,Cecily,Faircley,Female,70,70+,QLD,4301,8 Bluejay Road,Affluent Customer,IT,42,Yes,1
+572,Medium,Free,Rowland,Male,61,60-69,VIC,3796,24929 Spaight Junction,Mass Customer,Unknown,42,Yes,8
+572,Medium,Essie,Withur,Female,76,70+,VIC,3444,539 Graceland Pass,High Net Worth,Financial Services,42,No,7
+572,Medium,Guilbert,Bearns,Male,35,30-39,VIC,3226,47776 Packers Street,Mass Customer,Financial Services,42,Yes,8
+572,Medium,Egor,Mariette,Male,37,30-39,VIC,3163,79 Mockingbird Plaza,Affluent Customer,Financial Services,42,No,7
+589,Medium,Rolland,Esmead,Male,77,70+,NSW,2200,72008 7th Avenue,Affluent Customer,Health,41,No,8
+589,Medium,Kaela,Romaines,Female,46,40-49,NSW,2155,9193 Prairieview Drive,High Net Worth,Manufacturing,41,No,10
+589,Medium,Gaultiero,Fibbens,Male,37,30-39,NSW,2035,938 Bartillon Hill,Affluent Customer,Unknown,41,No,11
+589,Medium,Jo,Roberts,Female,72,70+,NSW,2440,20139 Lakewood Plaza,High Net Worth,Financial Services,41,Yes,3
+589,Medium,Consalve,Ballay,Male,58,50-59,NSW,2250,72 Village Terrace,Mass Customer,IT,41,Yes,8
+589,Medium,Lucretia,D'Agostini,Female,39,30-39,VIC,3185,4 Gale Center,High Net Worth,Manufacturing,41,No,7
+589,Medium,Xenia,Maleck,Female,57,50-59,VIC,3029,5 Southridge Hill,Mass Customer,Telecommunications,41,No,7
+596,Medium,Nadiya,Balasini,Female,67,60-69,NSW,2164,92934 Mallory Trail,Mass Customer,Financial Services,40,No,9
+596,Medium,Yuma,Dennick,Male,45,40-49,NSW,2528,89244 Macpherson Trail,Mass Customer,Manufacturing,40,Yes,8
+596,Medium,Zachariah,Meininking,Male,79,70+,NSW,2749,24815 Lindbergh Avenue,Affluent Customer,Financial Services,40,Yes,7
+596,Medium,Jenelle,Mc-Kerley,Female,75,70+,QLD,4068,9 Springview Terrace,Mass Customer,Financial Services,40,Yes,5
+596,Medium,Mandi,Adamsson,Female,25,Under 30,QLD,4165,25 Westerfield Road,Mass Customer,Manufacturing,40,Yes,5
+596,Medium,Nicolas,O'Donnell,Male,31,30-39,VIC,3177,3319 Anthes Crossing,Mass Customer,Unknown,40,Yes,7
+596,Medium,Morganica,Bentke,Female,40,40-49,VIC,3067,19453 Ramsey Point,Affluent Customer,IT,40,Yes,11
+603,Medium,Bernardine,Delmonti,Female,46,40-49,NSW,2540,0721 Meadow Ridge Pass,Mass Customer,Property,39,No,8
+603,Medium,Conroy,Rappaport,Male,52,50-59,NSW,2148,5219 Pearson Drive,High Net Worth,Health,39,No,9
+603,Medium,Mandie,MacAdie,Female,43,40-49,NSW,2110,1009 Roxbury Point,High Net Worth,Telecommunications,39,No,11
+603,Medium,Adria,Van den Velde,Female,39,30-39,NSW,2261,6030 Becker Plaza,Affluent Customer,Manufacturing,39,Yes,7
+603,Medium,Druci,Brandli,Female,66,60-69,QLD,4075,89105 Pearson Terrace,High Net Worth,Entertainment,39,Yes,7
+603,Medium,Zollie,Crinidge,Male,29,Under 30,QLD,4019,0 Esker Avenue,Mass Customer,Retail,39,Yes,5
+603,Medium,Park,Unknown,Male,40,40-49,QLD,4350,07 Boyd Drive,Affluent Customer,IT,39,No,7
+603,Medium,Harman,A'field,Male,57,50-59,QLD,4227,31815 Vermont Drive,Affluent Customer,Manufacturing,39,Yes,5
+603,Medium,Natividad,Balducci,Female,26,Under 30,VIC,3206,4472 Washington Junction,High Net Worth,Property,39,Yes,11
+603,Medium,Dena,Pabst,Female,30,30-39,VIC,3037,02023 Loeprich Drive,High Net Worth,Manufacturing,39,Yes,7
+613,Medium,Melba,Spellacy,Female,41,40-49,NSW,2232,0591 Anzinger Circle,Mass Customer,Health,38,No,10
+613,Medium,Christie,Anders,Male,48,40-49,NSW,2153,48 Ludington Plaza,Mass Customer,Retail,38,No,10
+613,Medium,Lela,Billing,Female,47,40-49,NSW,2571,095 Glacier Hill Circle,Mass Customer,Unknown,38,Yes,7
+613,Medium,Austine,Speedy,Female,77,70+,NSW,2558,69 Sunfield Terrace,High Net Worth,Agriculture,38,Yes,8
+613,Medium,Kellina,Haygreen,Female,51,50-59,NSW,2046,5731 Bunker Hill Lane,Affluent Customer,Entertainment,38,No,10
+613,Medium,Hedwig,Jayme,Female,65,60-69,NSW,2099,6293 Hooker Point,Affluent Customer,Property,38,No,10
+613,Medium,Weidar,Etheridge,Male,58,50-59,NSW,2422,0535 Jay Point,Mass Customer,Financial Services,38,Yes,4
+613,Medium,Rowen,Sollas,Male,57,50-59,QLD,4556,4 Anzinger Street,Mass Customer,Health,38,No,8
+613,Medium,Farris,Skettles,Male,52,50-59,VIC,3240,49309 Redwing Lane,Mass Customer,Unknown,38,Yes,7
+613,Medium,Celestina,Lethardy,Female,49,40-49,VIC,3163,53 Memorial Street,Mass Customer,IT,38,Yes,10
+623,Medium,Nichole,Leisman,Male,31,30-39,NSW,2068,35151 Bunker Hill Crossing,Affluent Customer,Property,37,No,12
+623,Medium,Wyn,Meach,Male,79,70+,NSW,2765,79 Armistice Junction,Mass Customer,Manufacturing,37,No,9
+623,Medium,Frederich,Glantz,Male,20,Under 30,NSW,2762,9 Glacier Hill Circle,High Net Worth,Manufacturing,37,Yes,8
+623,Medium,Claude,Bowstead,Female,20,Under 30,NSW,2217,5263 Stone Corner Crossing,Mass Customer,Manufacturing,37,No,12
+623,Medium,Morganica,Ainsbury,Female,44,40-49,NSW,2151,1 Raven Way,High Net Worth,Entertainment,37,Yes,10
+623,Medium,Lanny,Currall,Male,20,Under 30,NSW,2209,3 Redwing Center,High Net Worth,Unknown,37,Yes,10
+623,Medium,Marie-jeanne,Breawood,Female,64,60-69,NSW,2770,6 Prairieview Pass,High Net Worth,Health,37,No,6
+623,Medium,Jordan,Clampe,Male,78,70+,QLD,4207,276 Westend Road,Mass Customer,Financial Services,37,Yes,5
+623,Medium,Roddy,Rubinshtein,Male,30,30-39,QLD,4510,3 Mcguire Crossing,Mass Customer,Retail,37,Yes,7
+623,Medium,Malvin,Ryhorovich,Male,55,50-59,QLD,4818,5356 Sugar Plaza,Mass Customer,Unknown,37,No,3
+623,Medium,Cazzie,Stanwix,Male,57,50-59,QLD,4561,6026 Mallory Drive,High Net Worth,Manufacturing,37,Yes,7
+623,Medium,Alex,Patshull,Female,51,50-59,QLD,4165,446 High Crossing Way,Mass Customer,Retail,37,Yes,5
+623,Medium,Sherrie,Godleman,Female,39,30-39,VIC,3350,67 Shelley Crossing,Mass Customer,Manufacturing,37,No,2
+623,Medium,Lucius,Hatchell,Male,66,60-69,VIC,3782,432 Ronald Regan Court,Mass Customer,Retail,37,Yes,8
+623,Medium,Emeline,Vezey,Female,64,60-69,VIC,3759,2 Golden Leaf Parkway,Affluent Customer,Health,37,Yes,7
+623,Medium,Craggy,Happel,Male,38,30-39,VIC,3064,23 Del Sol Alley,High Net Worth,Manufacturing,37,Yes,6
+639,Medium,Sawyer,Sponton,Male,61,60-69,NSW,2126,5 Golf Terrace,Mass Customer,Property,36,Yes,11
+639,Medium,Quillan,Guinane,Male,71,70+,NSW,2177,803 Badeau Point,High Net Worth,Unknown,36,Yes,8
+639,Medium,Kipp,Stockport,Male,35,30-39,NSW,2022,02 Roth Drive,Mass Customer,Retail,36,Yes,11
+639,Medium,Lizbeth,Garvan,Female,21,Under 30,NSW,2141,5 Schurz Street,Mass Customer,Health,36,No,9
+639,Medium,Zondra,Ringham,Female,69,60-69,QLD,4510,416 Lighthouse Bay Lane,Mass Customer,Financial Services,36,Yes,5
+639,Medium,Kermit,Lebond,Male,37,30-39,QLD,4208,71 Ludington Center,Mass Customer,Financial Services,36,No,8
+639,Medium,Manny,Mandy,Male,40,40-49,QLD,4280,6 Union Center,Mass Customer,Agriculture,36,No,7
+639,Medium,Glennis,Flintoff,Female,61,60-69,VIC,3030,1601 Rutledge Lane,Affluent Customer,Health,36,Yes,7
+639,Medium,Glendon,Malham,Male,52,50-59,VIC,3030,6 Anzinger Pass,Mass Customer,Manufacturing,36,No,6
+648,Medium,Egon,Ortells,Male,41,40-49,NSW,2168,3 Sundown Hill,Affluent Customer,Manufacturing,35,No,9
+648,Medium,Frederigo,Cribbott,Male,52,50-59,NSW,2140,42280 Namekagon Crossing,Mass Customer,Health,35,No,8
+648,Medium,Yardley,Matten,Male,26,Under 30,QLD,4408,74 Everett Court,Mass Customer,Financial Services,35,No,2
+648,Medium,Pansie,Beccero,Female,53,50-59,QLD,4818,315 Hudson Road,Affluent Customer,Financial Services,35,Yes,5
+648,Medium,Sonny,McCart,Male,25,Under 30,VIC,3020,52752 Barby Hill,High Net Worth,Manufacturing,35,No,9
+648,Medium,Edin,Patinkin,Female,25,Under 30,VIC,3015,6 Milwaukee Hill,Mass Customer,Health,35,No,4
+654,Medium,Melinda,Hadlee,Female,52,50-59,NSW,2093,115 Montana Place,Affluent Customer,Financial Services,34,No,9
+654,Medium,Valerie,Pickover,Female,52,50-59,NSW,2756,92214 Spenser Road,Mass Customer,Financial Services,34,No,8
+654,Medium,Patricia,Everix,Female,39,30-39,NSW,2263,91164 Washington Terrace,Mass Customer,Health,34,No,7
+654,Medium,Harlin,Mazin,Male,43,40-49,NSW,2454,735 Westridge Road,Mass Customer,Manufacturing,34,Yes,7
+654,Medium,Margette,Gibard,Female,75,70+,NSW,2011,37068 Montana Street,Affluent Customer,Manufacturing,34,Yes,7
+654,Medium,Sada,Branton,Female,43,40-49,VIC,3199,9736 Mitchell Pass,Affluent Customer,Manufacturing,34,No,6
+654,Medium,Cami,Eitter,Female,38,30-39,VIC,3081,1408 Hovde Circle,High Net Worth,Manufacturing,34,Yes,9
+661,Medium,Sherill,Unknown,Female,26,Under 30,NSW,2880,53 Moulton Avenue,Mass Customer,Financial Services,33,No,1
+661,Medium,Elmira,Vasilyev,Female,66,60-69,NSW,2007,12 Eastlawn Terrace,High Net Worth,Manufacturing,33,No,9
+661,Medium,Shepherd,Dutchburn,Male,41,40-49,NSW,2160,8970 Anhalt Junction,High Net Worth,Financial Services,33,Yes,9
+661,Medium,Annabell,Downer,Female,62,60-69,NSW,2763,8738 Lukken Terrace,Affluent Customer,Unknown,33,No,9
+661,Medium,Inglis,Pickaver,Male,23,Under 30,NSW,2770,14067 Armistice Plaza,Affluent Customer,Telecommunications,33,No,8
+661,Medium,Abner,Fraschetti,Male,31,30-39,VIC,3805,67 Northport Avenue,Affluent Customer,Agriculture,33,No,7
+661,Medium,Erhard,O'Moylane,Male,39,30-39,VIC,3630,01124 Dottie Lane,Affluent Customer,Retail,33,Yes,2
+661,Medium,Burt,Vasechkin,Male,67,60-69,VIC,3338,89100 Rusk Crossing,Mass Customer,Retail,33,Yes,2
+669,Medium,Elbertina,Fendley,Female,25,Under 30,NSW,2117,743 Debra Court,Affluent Customer,Property,32,No,11
+669,Medium,Mick,Macewan,Male,50,50-59,NSW,2032,59254 Northland Alley,Mass Customer,Financial Services,32,No,10
+669,Medium,Carry,Costi,Female,45,40-49,NSW,2800,5316 Farwell Hill,Mass Customer,Property,32,No,4
+669,Medium,Stephani,Sidsaff,Female,44,40-49,NSW,2036,00 Southridge Avenue,Mass Customer,Financial Services,32,Yes,11
+669,Medium,Fayre,Brannigan,Female,25,Under 30,NSW,2234,31351 Sunbrook Place,Mass Customer,Manufacturing,32,Yes,10
+669,Medium,Mandie,Feares,Female,53,50-59,QLD,4053,39 Kedzie Pass,Mass Customer,Health,32,No,8
+669,Medium,Zechariah,McReidy,Male,39,30-39,QLD,4207,797 Westend Street,High Net Worth,Manufacturing,32,No,6
+669,Medium,Raynard,Unknown,Male,21,Under 30,QLD,4132,20187 Loomis Court,Affluent Customer,Health,32,No,6
+669,Medium,Hayes,Daveren,Male,64,60-69,QLD,4350,1 Becker Parkway,Affluent Customer,Manufacturing,32,Yes,2
+669,Medium,Renie,Laundon,Female,44,40-49,QLD,4118,1 Shelley Pass,Mass Customer,Entertainment,32,Yes,3
+669,Medium,Quentin,Gerleit,Female,27,Under 30,VIC,3806,88 Aberg Circle,Mass Customer,Manufacturing,32,No,8
+680,Medium,Jedediah,Kedie,Male,46,40-49,NSW,2763,283 Acker Drive,Mass Customer,Agriculture,31,Yes,9
+680,Medium,Laurie,Unknown,Male,38,30-39,NSW,2210,94 Barby Lane,Mass Customer,Entertainment,31,Yes,10
+680,Medium,Thaddus,Joder,Male,60,60-69,NSW,2290,27185 Fisk Drive,Mass Customer,Manufacturing,31,No,8
+680,Medium,Jesse,Alflat,Male,33,30-39,NSW,2145,49 Northfield Drive,High Net Worth,Unknown,31,No,9
+680,Medium,Benoit,Harniman,Male,41,40-49,QLD,4018,1582 Bashford Drive,Affluent Customer,Telecommunications,31,No,7
+680,Medium,Ewell,Paulusch,Male,19,Under 30,QLD,4032,8194 Lien Street,Mass Customer,Manufacturing,31,Yes,7
+680,Medium,Andree,Breeds,Female,63,60-69,VIC,3152,93 Scofield Pass,Affluent Customer,Financial Services,31,Yes,6
+687,Medium,Denys,Minshall,Female,56,50-59,NSW,2324,7 Myrtle Lane,Affluent Customer,Manufacturing,30,Yes,8
+687,Medium,Mariquilla,Springthorpe,Female,78,70+,NSW,2224,811 Melrose Park,Mass Customer,Unknown,30,Yes,10
+687,Medium,Whit,Emloch,Male,54,50-59,NSW,2220,105 Carpenter Court,Mass Customer,Health,30,Yes,9
+687,Medium,Theresina,Unknown,Female,30,30-39,NSW,2650,253 Katie Junction,Mass Customer,Agriculture,30,Yes,2
+687,Medium,Kissiah,Foat,Female,42,40-49,NSW,2281,1690 Forster Place,Mass Customer,Unknown,30,Yes,9
+687,Medium,Therese,Brotherhood,Female,36,30-39,NSW,2042,25044 Bay Avenue,Mass Customer,Health,30,No,10
+687,Medium,Lizette,McKeaveney,Female,23,Under 30,NSW,2050,6412 Butternut Road,High Net Worth,Health,30,Yes,10
+687,Medium,Stephi,Highton,Female,30,30-39,NSW,2154,293 Mendota Park,Mass Customer,Telecommunications,30,Yes,10
+687,Medium,Mavra,Finan,Female,50,50-59,NSW,2034,88 Shopko Way,Affluent Customer,Property,30,Yes,9
+687,Medium,Terrel,Keynd,Male,56,50-59,QLD,4221,65 David Pass,Mass Customer,Manufacturing,30,No,7
+687,Medium,Dickie,Cubbini,Male,65,60-69,QLD,4215,57666 Victoria Way,Mass Customer,Financial Services,30,Yes,2
+687,Medium,Brynn,Goodyear,Female,73,70+,VIC,3075,3 Sheridan Lane,Mass Customer,Health,30,Yes,7
+699,Medium,Gipsy,Ewestace,Female,61,60-69,NSW,2034,08708 Moulton Park,High Net Worth,Retail,29,Yes,12
+699,Medium,Nowell,Preddy,Male,32,30-39,NSW,2173,932 Glendale Avenue,Mass Customer,Manufacturing,29,No,9
+699,Medium,Gilbert,O'Fallone,Male,23,Under 30,NSW,2126,6 Havey Pass,High Net Worth,Entertainment,29,No,11
+699,Medium,Nev,Prosh,Male,67,60-69,NSW,2148,6115 Forest Crossing,Affluent Customer,Health,29,Yes,8
+699,Medium,Israel,Brough,Male,41,40-49,NSW,2281,43863 Victoria Lane,Mass Customer,Unknown,29,Yes,7
+699,Medium,Ellie,Toope,Female,44,40-49,NSW,2156,8734 Fulton Hill,High Net Worth,Property,29,Yes,11
+699,Medium,Solomon,Bruck,Male,60,60-69,QLD,4556,5 High Crossing Junction,Mass Customer,Health,29,No,8
+699,Medium,Georgi,Unknown,Male,47,40-49,VIC,3215,59 Garrison Terrace,High Net Worth,Manufacturing,29,No,4
+699,Medium,Casandra,Betteridge,Female,75,70+,VIC,3166,68 Bluestem Center,Affluent Customer,Financial Services,29,Yes,10
+708,Medium,Shepperd,Ricards,Male,50,50-59,NSW,2284,7 Oakridge Lane,Mass Customer,Health,28,Yes,4
+708,Medium,Shane,Killen,Male,61,60-69,NSW,2165,7 Hazelcrest Place,High Net Worth,Entertainment,28,No,8
+708,Medium,Bartram,Caltun,Male,61,60-69,NSW,2121,174 Farwell Point,Affluent Customer,Health,28,Yes,11
+708,Medium,Grannie,Cracker,Male,68,60-69,QLD,4217,87254 Hermina Pass,Mass Customer,Retail,28,Yes,8
+708,Medium,Seymour,Fellibrand,Male,46,40-49,QLD,4650,96081 Lakewood Hill,Affluent Customer,Unknown,28,Yes,2
+708,Medium,Claudine,Dymick,Female,52,50-59,VIC,3977,31675 Corry Way,Mass Customer,Health,28,No,5
+708,Medium,Rodolph,Denniss,Male,43,40-49,VIC,3356,91281 Transport Center,Affluent Customer,Property,28,Yes,2
+715,Medium,Lacy,Drance,Female,39,30-39,NSW,2750,492 Waywood Lane,Affluent Customer,Manufacturing,27,Yes,8
+715,Medium,Roberto,Harme,Male,66,60-69,NSW,2564,101 Starling Pass,High Net Worth,Unknown,27,No,9
+715,Medium,Clevey,Aisthorpe,Male,41,40-49,NSW,2009,0 Veith Way,Mass Customer,Unknown,27,Yes,9
+715,Medium,Adriena,Giffin,Female,60,60-69,NSW,2259,1 Manitowish Court,Affluent Customer,Agriculture,27,Yes,9
+715,Medium,Conway,Juarez,Male,50,50-59,QLD,4814,66904 American Ash Hill,Affluent Customer,Unknown,27,No,5
+715,Medium,Maisie,Maddox,Female,40,40-49,VIC,3226,8 Dennis Point,Affluent Customer,Financial Services,27,No,9
+715,Medium,Letizia,Poore,Female,79,70+,VIC,3677,95796 Mcbride Drive,Affluent Customer,Manufacturing,27,No,3
+715,Medium,Rozamond,Sommer,Female,51,50-59,VIC,3129,608 Dapin Court,Affluent Customer,IT,27,Yes,10
+715,Medium,Roldan,Raybould,Male,42,40-49,VIC,3158,85 Badeau Pass,Mass Customer,Financial Services,27,No,8
+724,Low,Bengt,Bilson,Male,45,40-49,NSW,2232,67 Grayhawk Circle,High Net Worth,Manufacturing,26,No,10
+724,Low,Reggie,Kernar,Female,46,40-49,NSW,2228,90 Northport Hill,High Net Worth,Financial Services,26,No,10
+724,Low,Otis,Ottey,Male,19,Under 30,QLD,4744,1562 Merchant Street,Mass Customer,Unknown,26,No,4
+724,Low,Beatrix,McGivena,Female,51,50-59,QLD,4879,6 Sutherland Parkway,Mass Customer,Health,26,Yes,10
+724,Low,Alanna,Lerway,Female,73,70+,VIC,3195,593 Alpine Drive,Mass Customer,Health,26,Yes,12
+724,Low,Verla,Dumingos,Female,46,40-49,VIC,3021,6784 Spohn Alley,Mass Customer,Telecommunications,26,Yes,8
+724,Low,Corene,Hallgate,Female,53,50-59,VIC,3103,2109 Shoshone Court,Mass Customer,Financial Services,26,Yes,12
+724,Low,Noel,Sturch,Female,66,60-69,VIC,3585,0736 West Crossing,Mass Customer,Health,26,No,1
+724,Low,Liane,Abelevitz,Female,41,40-49,VIC,3153,85340 Hovde Way,Mass Customer,Unknown,26,No,7
+733,Low,Carita,Sand,Female,40,40-49,NSW,2154,846 Loftsgordon Crossing,Mass Customer,Retail,25,No,11
+733,Low,Rosene,Beckey,Female,43,40-49,NSW,2107,02463 Portage Center,Mass Customer,Health,25,Yes,11
+733,Low,Nobe,McAughtry,Male,39,30-39,QLD,4510,1 Orin Hill,Mass Customer,Unknown,25,No,5
+733,Low,Sibby,Skinner,Female,36,30-39,QLD,4178,3 Sunbrook Alley,Mass Customer,Manufacturing,25,Yes,7
+733,Low,Riki,Wandtke,Female,55,50-59,QLD,4115,435 Mitchell Street,Mass Customer,Entertainment,25,Yes,7
+733,Low,Moll,Ogilby,Female,37,30-39,QLD,4123,6 Hansons Crossing,Mass Customer,Manufacturing,25,Yes,6
+733,Low,Agace,Hedge,Female,20,Under 30,VIC,3429,92 Petterle Place,Mass Customer,Unknown,25,Yes,8
+733,Low,Carolann,Raatz,Female,38,30-39,VIC,3977,817 Bunker Hill Place,High Net Worth,Unknown,25,No,6
+733,Low,Genni,Fanstone,Female,45,40-49,VIC,3149,1 Fair Oaks Alley,Mass Customer,Entertainment,25,No,10
+733,Low,Fitzgerald,Hellikes,Male,38,30-39,VIC,3040,315 Center Park,Mass Customer,Health,25,Yes,7
+733,Low,Nicol,Bertot,Female,40,40-49,VIC,3060,7 Elgar Hill,Affluent Customer,Financial Services,25,Yes,5
+744,Low,Aldin,Newsome,Male,36,30-39,NSW,2127,058 Morningstar Center,Mass Customer,Financial Services,24,No,9
+744,Low,Sid,Carlone,Male,46,40-49,QLD,4670,76 Sunnyside Avenue,Affluent Customer,Health,24,No,2
+744,Low,Colene,Fishleigh,Female,32,30-39,VIC,3149,44 Darwin Lane,Mass Customer,Financial Services,24,No,10
+744,Low,Corinna,Beretta,Female,21,Under 30,VIC,3023,72 Mccormick Circle,High Net Worth,Health,24,No,7
+744,Low,Lucky,Klainman,Female,70,70+,VIC,3758,0796 Barnett Plaza,Mass Customer,Retail,24,No,4
+744,Low,Dorie,Dunleavy,Female,55,50-59,VIC,3356,1 Mcguire Lane,Affluent Customer,Health,24,No,4
+744,Low,Darwin,Bumpas,Male,39,30-39,VIC,3082,6812 Gina Point,Affluent Customer,Health,24,Yes,7
+751,Low,Rutledge,Hallt,Male,41,40-49,NSW,2620,7 Nevada Crossing,Mass Customer,Financial Services,23,No,7
+751,Low,Parnell,Lamprey,Male,40,40-49,NSW,2165,7353 Mallard Junction,High Net Worth,Financial Services,23,No,6
+751,Low,Kipper,Circuit,Male,43,40-49,NSW,2140,3867 Barby Hill,Mass Customer,Agriculture,23,Yes,8
+751,Low,Byrom,Ramas,Male,24,Under 30,NSW,2528,2 Jackson Place,High Net Worth,Manufacturing,23,No,7
+751,Low,Janaye,Eade,Female,33,30-39,NSW,2420,2782 Northridge Street,Affluent Customer,Health,23,No,3
+751,Low,Amil,Ennor,Female,22,Under 30,VIC,3109,2093 Amoth Pass,Mass Customer,Health,23,Yes,11
+751,Low,Reinhard,Oscroft,Male,67,60-69,VIC,3690,045 Magdeline Court,High Net Worth,Health,23,No,1
+751,Low,Wrennie,Dwelly,Female,77,70+,VIC,3020,179 Carey Terrace,Mass Customer,Manufacturing,23,No,9
+751,Low,Michele,Pammenter,Male,34,30-39,VIC,3198,37 Mesta Road,High Net Worth,Health,23,No,8
+751,Low,Candy,Unknown,Female,40,40-49,VIC,3500,59252 Maryland Drive,Mass Customer,Financial Services,23,No,3
+761,Low,Davide,Senten,Male,76,70+,NSW,2171,23737 Bartillon Street,Mass Customer,Manufacturing,22,No,9
+761,Low,Wilburt,Padden,Male,23,Under 30,NSW,2148,22 Muir Avenue,Mass Customer,Manufacturing,22,No,5
+761,Low,Wilone,Champley,Female,34,30-39,NSW,2077,9346 Lyons Point,High Net Worth,Manufacturing,22,No,10
+761,Low,Cristen,Maroney,Female,18,Under 30,QLD,4214,27 Karstens Crossing,High Net Worth,IT,22,Yes,7
+761,Low,Bessy,Saladin,Female,78,70+,QLD,4075,60073 Pankratz Pass,Mass Customer,Manufacturing,22,Yes,10
+761,Low,Eddy,Sturch,Male,56,50-59,QLD,4158,1 Kinsman Crossing,High Net Worth,Financial Services,22,Yes,6
+761,Low,Delcina,Hursey,Female,49,40-49,QLD,4132,804 Washington Point,Mass Customer,Financial Services,22,Yes,4
+761,Low,Lynnett,Tipper,Female,24,Under 30,VIC,3109,9 Ridgeview Avenue,High Net Worth,Health,22,Yes,10
+761,Low,Cal,Van den Velde,Male,21,Under 30,VIC,3174,77916 Moland Park,Affluent Customer,Financial Services,22,Yes,6
+761,Low,Judi,Cazereau,Female,20,Under 30,VIC,3851,22 Farmco Avenue,Affluent Customer,Unknown,22,Yes,3
+771,Low,Jamie,Jiruca,Female,54,50-59,NSW,2230,5013 Erie Crossing,Mass Customer,Agriculture,21,No,9
+771,Low,Aldric,Birney,Male,46,40-49,NSW,2546,5 Caliangt Center,Mass Customer,Manufacturing,21,Yes,6
+771,Low,Kippar,Brimilcome,Male,79,70+,NSW,2089,082 Welch Lane,Mass Customer,Health,21,No,11
+771,Low,Jackie,Pays,Male,62,60-69,NSW,2135,75024 Ronald Regan Hill,Mass Customer,Health,21,No,12
+771,Low,Herbert,Henryson,Male,22,Under 30,NSW,2528,05123 Bobwhite Plaza,Mass Customer,Unknown,21,No,9
+771,Low,Shannen,Lewin,Female,26,Under 30,QLD,4210,29 Aberg Crossing,High Net Worth,Agriculture,21,No,6
+771,Low,Maris,Leete,Female,44,40-49,QLD,4300,06 Main Alley,Mass Customer,Retail,21,No,4
+771,Low,Jerrine,Cosbey,Female,39,30-39,VIC,3094,29307 Russell Avenue,High Net Worth,Financial Services,21,Yes,9
+771,Low,Laurena,Unknown,Female,56,50-59,VIC,3810,7 Messerschmidt Crossing,High Net Worth,Unknown,21,No,6
+771,Low,Marinna,Kauschke,Female,44,40-49,VIC,3174,9 Forster Circle,Affluent Customer,Financial Services,21,Yes,3
+781,Low,Cobbie,Bruyett,Male,61,60-69,NSW,2500,8593 Prairie Rose Way,Mass Customer,Unknown,20,Yes,8
+781,Low,Cecelia,Cisar,Female,32,30-39,QLD,4212,665 Sachs Way,Mass Customer,Property,20,Yes,7
+783,Low,Dyane,Burwell,Female,65,60-69,NSW,2640,51 Hooker Court,Mass Customer,Retail,19,Yes,2
+783,Low,Reynold,Elman,Male,77,70+,NSW,2390,966 Sunnyside Center,Mass Customer,Manufacturing,19,No,2
+783,Low,Corrine,Baribal,Female,69,60-69,NSW,2170,3 Mallory Circle,Affluent Customer,Unknown,19,Yes,8
+783,Low,Hussein,Tapenden,Male,64,60-69,NSW,2747,0197 Sachs Avenue,Affluent Customer,Health,19,Yes,8
+783,Low,Dory,Malpass,Female,45,40-49,QLD,4103,3653 Steensland Road,Affluent Customer,Unknown,19,Yes,8
+788,Low,Vladimir,Westmerland,Male,61,60-69,NSW,2640,102 Charing Cross Terrace,Mass Customer,Manufacturing,18,Yes,4
+788,Low,Dallas,Lavalde,Female,19,Under 30,NSW,2323,16898 Donald Plaza,Mass Customer,Unknown,18,No,4
+788,Low,Barth,Weare,Male,71,70+,NSW,2541,784 Lotheville Court,Mass Customer,Health,18,Yes,5
+788,Low,Gallagher,Bromell,Male,61,60-69,QLD,4556,91634 Badeau Crossing,Mass Customer,Unknown,18,No,8
+788,Low,Sindee,Jasik,Female,75,70+,QLD,4030,0689 Melby Park,Mass Customer,Health,18,Yes,9
+788,Low,Symon,Mawne,Male,74,70+,VIC,3350,37439 High Crossing Circle,Mass Customer,Property,18,Yes,4
+788,Low,Farra,Matyushkin,Female,43,40-49,VIC,3170,52761 Portage Crossing,High Net Worth,Manufacturing,18,Yes,9
+788,Low,Gerik,Woodroof,Male,58,50-59,VIC,3175,41 Kropf Road,High Net Worth,Financial Services,18,Yes,7
+788,Low,Pierrette,Gummie,Female,51,50-59,VIC,3143,29 Maple Trail,Affluent Customer,Retail,18,No,8
+788,Low,Martino,Scoles,Male,42,40-49,VIC,3620,47 Scofield Junction,Mass Customer,Financial Services,18,No,4
+798,Low,Virginia,De Antoni,Female,53,50-59,NSW,2030,88093 Pierstorff Plaza,High Net Worth,Telecommunications,17,Yes,10
+798,Low,Shepperd,Leonards,Male,36,30-39,NSW,2147,38 Nobel Lane,Mass Customer,Manufacturing,17,Yes,9
+798,Low,Haleigh,Unknown,Female,65,60-69,QLD,4503,49 Jana Point,Mass Customer,Financial Services,17,Yes,4
+798,Low,Alon,Unknown,Male,18,Under 30,QLD,4218,770 Crest Line Parkway,Affluent Customer,Unknown,17,No,3
+798,Low,Diego,Van den Broek,Male,53,50-59,QLD,4055,8 Schlimgen Drive,Affluent Customer,Manufacturing,17,Yes,7
+798,Low,Heloise,Fairpool,Female,41,40-49,QLD,4680,005 Loeprich Way,High Net Worth,Manufacturing,17,No,3
+798,Low,Ross,Vidgen,Male,70,70+,QLD,4032,2874 Bay Hill,Affluent Customer,Retail,17,No,9
+798,Low,Melloney,Temby,Female,63,60-69,QLD,4702,33475 Fair Oaks Junction,Affluent Customer,Financial Services,17,Yes,2
+798,Low,Dyann,Olechnowicz,Female,78,70+,VIC,3031,0474 Bowman Hill,Mass Customer,Manufacturing,17,No,10
+798,Low,Marissa,O'Scandall,Female,44,40-49,VIC,3199,45000 Randy Court,Affluent Customer,Unknown,17,Yes,7
+808,Low,Roseanne,Caruth,Female,60,60-69,NSW,2763,33652 Lyons Alley,Mass Customer,Health,16,No,9
+808,Low,Allyson,Petchell,Female,47,40-49,NSW,2170,98221 Pennsylvania Place,High Net Worth,Telecommunications,16,No,8
+808,Low,Jethro,Mertel,Male,39,30-39,NSW,2262,3460 Dapin Street,Mass Customer,Agriculture,16,Yes,6
+808,Low,Rodney,Trethewey,Male,20,Under 30,VIC,3030,737 Service Lane,Affluent Customer,Financial Services,16,No,8
+808,Low,Hildegarde,Bamb,Female,56,50-59,VIC,3910,5070 Division Parkway,High Net Worth,Unknown,16,Yes,9
+808,Low,Reinold,Natt,Male,53,50-59,VIC,3207,70 Evergreen Hill,High Net Worth,Financial Services,16,Yes,8
+814,Low,Chanda,Mensler,Female,45,40-49,NSW,2212,0 Mockingbird Plaza,Mass Customer,Manufacturing,15,Yes,10
+814,Low,Katheryn,Kinner,Female,44,40-49,NSW,2518,1665 Kenwood Center,High Net Worth,Entertainment,15,No,6
+814,Low,Mair,Erett,Female,60,60-69,NSW,2117,79 Armistice Parkway,Affluent Customer,Unknown,15,No,7
+814,Low,Donn,Chaney,Male,66,60-69,QLD,4701,4 Schlimgen Trail,Mass Customer,Unknown,15,No,3
+814,Low,Paquito,Atwood,Male,45,40-49,VIC,3199,2 Magdeline Street,Affluent Customer,Manufacturing,15,No,8
+814,Low,Isadora,Ducker,Female,44,40-49,VIC,3153,2972 Holy Cross Crossing,Affluent Customer,Unknown,15,Yes,5
+814,Low,Skipp,Swales,Male,44,40-49,VIC,3029,76 Green Ridge Drive,High Net Worth,Entertainment,15,Yes,7
+814,Low,Elianora,Poolton,Female,73,70+,VIC,3134,5 Macpherson Drive,Mass Customer,Unknown,15,Yes,9
+814,Low,Nalani,Hallad,Female,18,Under 30,VIC,3184,1 Oriole Crossing,Affluent Customer,Health,15,Yes,9
+814,Low,Benedikt,Adamou,Male,30,30-39,VIC,3564,4 Bluestem Pass,Mass Customer,Health,15,No,3
+814,Low,Esme,Pilipets,Male,50,50-59,VIC,3228,9 Ruskin Way,Mass Customer,Health,15,Yes,9
+814,Low,Datha,Fishburn,Female,27,Under 30,VIC,3079,6 Caliangt Way,Mass Customer,Retail,15,No,12
+826,Low,Esther,Rooson,Female,36,30-39,NSW,2046,5186 Main Trail,Mass Customer,Financial Services,14,No,9
+826,Low,Lyndell,Jereatt,Female,23,Under 30,NSW,2122,58770 Monterey Plaza,High Net Worth,Unknown,14,No,12
+826,Low,Sheena,Kybbye,Female,61,60-69,QLD,4852,306 Clemons Junction,Affluent Customer,Financial Services,14,Yes,1
+826,Low,Wilbert,O'Loughnan,Male,34,30-39,QLD,4055,22580 Doe Crossing Drive,Mass Customer,Financial Services,14,Yes,9
+826,Low,Julita,Prene,Female,38,30-39,QLD,4128,5 Myrtle Junction,High Net Worth,Manufacturing,14,Yes,2
+826,Low,Lyon,Brittan,Male,45,40-49,VIC,3153,540 Sachs Road,High Net Worth,Retail,14,No,8
+826,Low,Deirdre,Burgoine,Female,62,60-69,VIC,3000,0 Stoughton Park,High Net Worth,Health,14,No,1
+833,Low,Ricki,Dobrowski,Male,42,40-49,NSW,2835,8 Eggendart Pass,Mass Customer,Manufacturing,13,Yes,1
+833,Low,Sharai,Priddie,Female,56,50-59,NSW,2145,5202 Crowley Place,Mass Customer,Retail,13,No,9
+833,Low,Tina,Dunstan,Female,78,70+,NSW,2171,98555 Victoria Hill,Affluent Customer,Retail,13,No,7
+833,Low,Milty,Brauninger,Male,72,70+,NSW,2640,54 6th Trail,High Net Worth,Unknown,13,No,7
+833,Low,Levin,Coxen,Male,62,60-69,NSW,2753,32 Hazelcrest Court,Mass Customer,Property,13,No,8
+833,Low,Kippar,Whyatt,Male,57,50-59,NSW,2259,264 Valley Edge Pass,Mass Customer,Property,13,No,7
+833,Low,Nolly,Ivanchikov,Male,23,Under 30,NSW,2049,6792 Kropf Hill,High Net Worth,Manufacturing,13,Yes,11
+833,Low,Suzy,Trounson,Female,70,70+,QLD,4152,0627 Golf Center,Mass Customer,Financial Services,13,Yes,9
+833,Low,Kenneth,Elleyne,Male,60,60-69,VIC,3145,27429 Dottie Plaza,Mass Customer,Financial Services,13,No,11
+842,Low,Thaxter,Kingsbury,Male,67,60-69,NSW,2067,3 Vermont Lane,Mass Customer,Agriculture,12,No,12
+842,Low,Daryl,Pauncefort,Female,38,30-39,NSW,2380,0 Dexter Parkway,Mass Customer,Financial Services,12,Yes,3
+842,Low,Jenelle,Fearnill,Female,59,50-59,NSW,2144,06 Old Gate Park,High Net Worth,Health,12,No,9
+842,Low,Celia,Bryden,Female,74,70+,NSW,2114,2905 Towne Place,High Net Worth,Manufacturing,12,No,9
+842,Low,Josepha,Clamp,Female,56,50-59,NSW,2069,2 Harper Junction,High Net Worth,Unknown,12,No,12
+842,Low,Brendis,Pineaux,Male,39,30-39,NSW,2560,43030 Carberry Way,Mass Customer,Manufacturing,12,No,4
+842,Low,Cord,Dunsmore,Male,18,Under 30,QLD,4301,596 Boyd Park,Mass Customer,Manufacturing,12,Yes,3
+842,Low,Tabbie,Curner,Male,20,Under 30,VIC,3021,89 Parkside Street,Mass Customer,Retail,12,No,6
+842,Low,Nobe,Trowsdale,Male,49,40-49,VIC,3816,36506 Bartillon Point,Mass Customer,Financial Services,12,No,3
+842,Low,Luci,Dyter,Female,65,60-69,VIC,3981,2 Namekagon Trail,High Net Worth,Manufacturing,12,No,7
+842,Low,Maximilien,Bourget,Male,48,40-49,VIC,3337,2941 Loftsgordon Hill,Mass Customer,Financial Services,12,Yes,7
+853,Low,Teddie,Burchill,Male,49,40-49,NSW,2161,321 Raven Plaza,Mass Customer,Manufacturing,11,Yes,9
+853,Low,Sherilyn,Canero,Female,21,Under 30,NSW,2484,8288 Lyons Way,High Net Worth,Health,11,Yes,7
+853,Low,Caron,Kezar,Female,64,60-69,NSW,2835,40553 Rigney Avenue,Mass Customer,Health,11,No,1
+853,Low,Kizzee,Kemston,Female,56,50-59,NSW,2767,5979 Green Ridge Way,Mass Customer,Health,11,No,8
+853,Low,Deirdre,Sturgeon,Female,52,50-59,NSW,2232,7 Sycamore Terrace,Mass Customer,Retail,11,Yes,10
+853,Low,Becky,Lassen,Female,44,40-49,NSW,2251,41153 Pond Park,Mass Customer,Financial Services,11,Yes,8
+853,Low,Mycah,Beaston,Male,56,50-59,NSW,2221,2 Mandrake Street,High Net Worth,Unknown,11,Yes,11
+853,Low,Latrena,Yetts,Female,18,Under 30,NSW,2871,53877 Dakota Crossing,High Net Worth,Manufacturing,11,Yes,3
+853,Low,Rourke,Gillbard,Male,72,70+,QLD,4817,75 Cordelia Trail,Mass Customer,Property,11,No,4
+853,Low,Sharline,Abyss,Female,57,50-59,QLD,4011,367 Bay Point,Mass Customer,Unknown,11,Yes,4
+853,Low,Madison,Lars,Male,50,50-59,QLD,4500,9503 New Castle Street,Mass Customer,Health,11,No,9
+853,Low,Hamel,Curzey,Male,27,Under 30,QLD,4000,6936 Homewood Avenue,Mass Customer,Unknown,11,Yes,7
+853,Low,Antony,Tuma,Male,63,60-69,VIC,3078,93264 Almo Plaza,High Net Worth,Telecommunications,11,Yes,10
+853,Low,Annabelle,Hanwell,Female,66,60-69,VIC,3083,99 Sherman Parkway,High Net Worth,Manufacturing,11,Yes,12
+853,Low,Mel,Rochford,Female,28,Under 30,VIC,3013,56334 Vera Crossing,Mass Customer,Retail,11,Yes,9
+868,Low,Cariotta,Unknown,Female,43,40-49,NSW,2527,2336 Continental Point,Affluent Customer,Entertainment,10,Yes,7
+868,Low,Elvira,Darthe,Female,42,40-49,NSW,2168,89 Green Ridge Point,Affluent Customer,Financial Services,10,No,9
+868,Low,Gretel,Paschke,Female,61,60-69,QLD,4074,72 Melrose Street,Mass Customer,Financial Services,10,Yes,7
+868,Low,Ardelis,Forrester,Female,43,40-49,VIC,3505,5 Colorado Crossing,Affluent Customer,Financial Services,10,No,5
+868,Low,Packston,Wackett,Male,67,60-69,VIC,3192,7 Northridge Court,Mass Customer,Financial Services,10,No,9
+873,Low,Pietra,Buckleigh,Female,68,60-69,NSW,2024,387 Dixon Alley,High Net Worth,Unknown,9,No,10
+873,Low,Sigismund,Sedger,Male,18,Under 30,NSW,2155,8069 Sunbrook Way,Affluent Customer,Manufacturing,9,No,10
+873,Low,Flin,Yoskowitz,Male,22,Under 30,NSW,2574,9940 Manley Drive,Mass Customer,Health,9,Yes,7
+873,Low,Roberta,Goodale,Female,70,70+,QLD,4211,013 David Junction,Mass Customer,Property,9,Yes,7
+873,Low,Evonne,Bembridge,Female,48,40-49,VIC,3103,13272 Basil Avenue,Mass Customer,Retail,9,Yes,9
+878,Low,Marysa,Rouchy,Female,18,Under 30,NSW,2026,411 Twin Pines Way,Affluent Customer,Entertainment,8,No,9
+878,Low,Kariotta,Naper,Female,65,60-69,NSW,2756,87 Crescent Oaks Alley,Mass Customer,Health,8,No,10
+878,Low,Cami,Barnbrook,Female,54,50-59,QLD,4285,890 Truax Lane,Affluent Customer,Health,8,Yes,2
+878,Low,Jillane,Simion,Female,43,40-49,QLD,4209,7 Caliangt Street,High Net Worth,Manufacturing,8,No,3
+878,Low,Katharine,Redbourn,Female,50,50-59,VIC,3134,178 Waxwing Trail,Affluent Customer,Manufacturing,8,Yes,10
+878,Low,Ebony,Conrad,Female,18,Under 30,VIC,3029,990 Hoffman Avenue,Mass Customer,Financial Services,8,Yes,7
+878,Low,Hyman,Petrolli,Male,52,50-59,VIC,3782,290 Menomonie Circle,Affluent Customer,Unknown,8,Yes,7
+885,Low,Hunfredo,Hayball,Male,23,Under 30,NSW,2227,60461 Esch Avenue,Affluent Customer,IT,7,No,8
+885,Low,Cirillo,Frossell,Male,49,40-49,NSW,2111,602 Meadow Vale Lane,Mass Customer,Unknown,7,No,12
+885,Low,Muffin,Grigolon,Male,38,30-39,NSW,2232,4597 Marcy Point,Mass Customer,Telecommunications,7,No,10
+885,Low,Gabrila,Toopin,Female,54,50-59,NSW,2456,1914 Oakridge Place,Mass Customer,Manufacturing,7,No,6
+885,Low,Gregorius,Leal,Male,66,60-69,NSW,2033,66 Merry Court,Affluent Customer,Retail,7,Yes,12
+885,Low,Dillon,Bannister,Male,72,70+,NSW,2062,43 Dayton Drive,Mass Customer,Unknown,7,No,9
+885,Low,Phyllis,Wibberley,Female,46,40-49,NSW,2066,03 Bellgrove Avenue,Affluent Customer,Retail,7,No,12
+885,Low,Anthony,Morison,Male,79,70+,NSW,2759,276 Derek Circle,Mass Customer,Health,7,No,9
+885,Low,Kinna,Kollasch,Female,31,30-39,QLD,4060,232 Knutson Park,High Net Worth,Property,7,No,10
+885,Low,Reginald,Jermy,Male,57,50-59,QLD,4128,540 Katie Street,High Net Worth,Unknown,7,Yes,8
+885,Low,Monty,Thomazin,Male,66,60-69,VIC,3105,30738 Muir Avenue,Mass Customer,Unknown,7,Yes,10
+885,Low,Dolorita,Strutton,Female,26,Under 30,VIC,3178,07 Acker Pass,Affluent Customer,Manufacturing,7,No,8
+897,Low,Welby,Lourenco,Male,42,40-49,NSW,2138,801 Atwood Alley,High Net Worth,Financial Services,6,Yes,9
+897,Low,Claresta,MacConnulty,Female,60,60-69,NSW,2026,0516 Fremont Point,Mass Customer,Unknown,6,Yes,9
+897,Low,Opal,Cleare,Female,40,40-49,NSW,2066,247 Blue Bill Park Parkway,Affluent Customer,Property,6,Yes,9
+897,Low,Katleen,Arnoult,Female,41,40-49,NSW,2066,540 Farragut Avenue,Mass Customer,Manufacturing,6,Yes,9
+897,Low,Skippie,Yearsley,Male,61,60-69,QLD,4350,95306 John Wall Avenue,Mass Customer,Financial Services,6,No,5
+897,Low,Yorgos,Dewhurst,Male,67,60-69,QLD,4701,4 Talmadge Road,Affluent Customer,Agriculture,6,No,1
+897,Low,Clarabelle,Broschek,Female,54,50-59,QLD,4035,8491 Pennsylvania Crossing,Mass Customer,Manufacturing,6,No,6
+897,Low,Vincent,Jopke,Male,45,40-49,VIC,3687,45788 Stang Plaza,Affluent Customer,Property,6,No,3
+897,Low,Kyle,Michie,Female,59,50-59,VIC,3032,07226 Anzinger Avenue,Mass Customer,Unknown,6,Yes,8
+897,Low,Orly,Nesbitt,Female,32,30-39,VIC,3163,7 Beilfuss Road,High Net Worth,Manufacturing,6,Yes,6
+907,Low,Tabbatha,Averill,Female,40,40-49,NSW,2257,663 8th Parkway,Affluent Customer,Unknown,5,Yes,8
+907,Low,Yancy,Clementet,Male,49,40-49,NSW,2147,9 Union Center,High Net Worth,Unknown,5,No,9
+907,Low,Kahaleel,Unknown,Male,75,70+,NSW,2035,12 Arapahoe Park,High Net Worth,Unknown,5,No,12
+907,Low,Dodi,Kiggel,Female,37,30-39,NSW,2114,05 Everett Trail,Mass Customer,Financial Services,5,Yes,11
+907,Low,Briana,Trill,Female,73,70+,NSW,2137,0433 La Follette Road,High Net Worth,Health,5,No,11
+907,Low,Penrod,Tomasicchio,Male,49,40-49,NSW,2318,30 Harper Trail,High Net Worth,Health,5,No,9
+907,Low,Augusta,Munns,Female,66,60-69,NSW,2074,607 Memorial Avenue,Mass Customer,Unknown,5,No,11
+907,Low,Renell,Earley,Female,63,60-69,QLD,4171,79 Manufacturers Plaza,Mass Customer,Financial Services,5,Yes,5
+907,Low,Petr,Westman,Male,30,30-39,QLD,4556,98454 Dapin Park,Mass Customer,Property,5,No,7
+907,Low,Angele,Cadore,Female,63,60-69,QLD,4125,85894 Amoth Court,Mass Customer,Unknown,5,Yes,7
+907,Low,Fabio,Commuzzo,Male,56,50-59,VIC,3806,66 Shopko Circle,Mass Customer,Manufacturing,5,No,8
+907,Low,Morgen,Newport,Female,57,50-59,VIC,3340,9 Washington Center,Mass Customer,Manufacturing,5,No,4
+919,Low,Rowan,Summerly,Male,43,40-49,NSW,2209,58231 Tomscot Plaza,Mass Customer,Entertainment,4,No,10
+919,Low,Almira,Mangion,Female,21,Under 30,NSW,2230,179 Anzinger Center,Affluent Customer,Financial Services,4,Yes,12
+919,Low,Inglebert,Aspinal,Male,44,40-49,NSW,2176,612 Annamark Center,Mass Customer,Financial Services,4,No,8
+919,Low,Simonette,Unknown,Female,27,Under 30,NSW,2232,66 Hoffman Court,Affluent Customer,Manufacturing,4,Yes,8
+919,Low,Glenn,Casbourne,Female,36,30-39,QLD,4207,2 Morrow Alley,Mass Customer,Manufacturing,4,No,1
+919,Low,Harman,Lynds,Male,56,50-59,QLD,4105,538 Gina Way,Mass Customer,Unknown,4,Yes,8
+919,Low,Barth,Sapshed,Male,23,Under 30,QLD,4520,65 Milwaukee Lane,Mass Customer,Financial Services,4,Yes,10
+919,Low,Tedra,Goodbanne,Female,39,30-39,VIC,3934,8 Debs Road,Mass Customer,Unknown,4,Yes,9
+919,Low,Ariel,McCloid,Male,23,Under 30,VIC,3630,99 Quincy Parkway,High Net Worth,Unknown,4,Yes,1
+919,Low,Carl,Troyes,Male,44,40-49,VIC,3109,1217 Melody Alley,Mass Customer,Property,4,No,10
+929,Low,Emilie,Brody,Female,38,30-39,NSW,2073,5388 Burrows Alley,Mass Customer,Unknown,3,Yes,11
+929,Low,Bink,Bentje,Male,60,60-69,NSW,2680,8427 Moulton Place,High Net Worth,Financial Services,3,Yes,3
+929,Low,Donaugh,Benedict,Male,26,Under 30,NSW,2233,30049 Brown Road,Mass Customer,Property,3,No,9
+929,Low,Evered,Gludor,Male,66,60-69,NSW,2168,305 Sloan Junction,High Net Worth,Manufacturing,3,Yes,8
+929,Low,Peria,Rantoull,Female,42,40-49,QLD,4500,8350 Moulton Terrace,Mass Customer,Financial Services,3,No,4
+929,Low,Debbie,Tillman,Female,27,Under 30,QLD,4551,527 Jay Trail,High Net Worth,Manufacturing,3,Yes,8
+929,Low,Audry,Fann,Female,60,60-69,VIC,3029,19 Debs Parkway,Mass Customer,Health,3,Yes,6
+929,Low,Leisha,McConway,Female,42,40-49,VIC,3175,95 Del Mar Court,Mass Customer,Financial Services,3,Yes,8
+929,Low,Ted,Izacenko,Male,58,50-59,VIC,3130,2 Shasta Place,High Net Worth,Entertainment,3,No,10
+938,Low,Karly,Willavize,Female,63,60-69,NSW,2190,193 North Point,High Net Worth,Manufacturing,2,No,10
+938,Low,Viki,Coutts,Female,65,60-69,NSW,2287,6 Golf View Alley,Mass Customer,Property,2,Yes,4
+938,Low,Alano,Satchel,Male,19,Under 30,NSW,2429,87107 Shelley Crossing,Mass Customer,Unknown,2,No,7
+938,Low,Judie,Pirkis,Female,22,Under 30,NSW,2111,6 Loftsgordon Pass,Affluent Customer,Unknown,2,Yes,11
+938,Low,Darryl,Hovee,Female,73,70+,NSW,2047,381 Emmet Terrace,Mass Customer,Financial Services,2,Yes,12
+938,Low,Lezlie,Clemits,Female,44,40-49,NSW,2155,0504 Nevada Drive,Mass Customer,Financial Services,2,Yes,10
+938,Low,Krystyna,Airey,Female,67,60-69,QLD,4006,75760 Toban Junction,Mass Customer,Unknown,2,Yes,5
+938,Low,Debbi,Dannatt,Female,59,50-59,QLD,4218,3 Pepper Wood Hill,Affluent Customer,Unknown,2,No,10
+946,Low,Art,Carolan,Male,63,60-69,NSW,2570,57903 Hanson Parkway,Affluent Customer,Unknown,1,Yes,9
+946,Low,Wilfrid,Gertray,Male,75,70+,NSW,2766,38407 Sutteridge Circle,Mass Customer,Financial Services,1,No,8
+946,Low,Verne,Loalday,Male,35,30-39,NSW,2082,598 Memorial Place,High Net Worth,IT,1,No,10
+946,Low,Michal,Bryan,Female,48,40-49,QLD,4000,4275 Bluestem Pass,Mass Customer,Manufacturing,1,Yes,8
+946,Low,Frans,Idale,Male,48,40-49,QLD,4350,96 Hermina Place,Mass Customer,Manufacturing,1,No,2
+946,Low,Wyndham,Woolford,Male,38,30-39,VIC,3977,9107 Pine View Plaza,Mass Customer,Manufacturing,1,No,6
+946,Low,Noak,Sleany,Male,52,50-59,VIC,3121,1 Roth Plaza,Affluent Customer,Financial Services,1,No,10
+946,Low,Pancho,Edis,Male,47,40-49,VIC,3023,64467 Pankratz Pass,Mass Customer,Unknown,1,No,7
+954,Low,Tobias,Woodhams,Male,56,50-59,NSW,2759,4 Valley Edge Plaza,Mass Customer,Health,0,No,9
+954,Low,Honey,Gosdin,Female,36,30-39,NSW,2582,066 Warner Trail,Mass Customer,Property,0,No,9
+954,Low,Katy,Crooke,Female,40,40-49,NSW,2111,67081 Burrows Center,Mass Customer,Health,0,No,12
+954,Low,Cherye,Stanfield,Female,36,30-39,NSW,2256,56766 Mariners Cove Place,Affluent Customer,Manufacturing,0,No,9
+954,Low,Sonia,Dunstall,Female,42,40-49,NSW,2570,99 Park Meadow Hill,Mass Customer,Financial Services,0,No,9
+954,Low,Meriel,Tapp,Female,22,Under 30,VIC,3280,65 Milwaukee Hill,Mass Customer,IT,0,No,2
+954,Low,Katie,Warhurst,Female,26,Under 30,VIC,3064,96 Rutledge Drive,High Net Worth,Retail,0,Yes,5

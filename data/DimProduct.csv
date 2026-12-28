@@ -1,0 +1,105 @@
+product_key,brand,product_line,product_class,product_size,list_price,standard_cost
+0,Unknown,Unknown,Unknown,Unknown,,
+1,Giant Bicycles,Road,low,small,590.26,525.33
+2,Giant Bicycles,Road,medium,medium,792.9,594.68
+3,Giant Bicycles,Road,medium,medium,1538.99,829.65
+4,Giant Bicycles,Standard,high,medium,1129.13,677.48
+5,Giant Bicycles,Standard,high,medium,1179.0,707.4
+6,Giant Bicycles,Standard,high,medium,1274.93,764.96
+7,Giant Bicycles,Standard,high,small,1977.36,1759.85
+8,Giant Bicycles,Standard,medium,large,569.56,528.43
+9,Giant Bicycles,Standard,medium,large,1635.3,993.66
+10,Giant Bicycles,Standard,medium,large,1765.3,709.48
+11,Giant Bicycles,Standard,medium,large,1812.75,582.48
+12,Giant Bicycles,Standard,medium,medium,230.91,173.18
+13,Giant Bicycles,Standard,medium,medium,642.7,211.37
+14,Giant Bicycles,Standard,medium,medium,1403.5,954.82
+15,Giant Bicycles,Standard,medium,small,1311.44,1167.18
+16,Giant Bicycles,Touring,medium,large,1873.97,863.95
+17,Norco Bicycles,Mountain,low,small,688.63,612.88
+18,Norco Bicycles,Road,high,large,774.53,464.72
+19,Norco Bicycles,Road,medium,large,1240.31,795.1
+20,Norco Bicycles,Road,medium,medium,543.39,407.54
+21,Norco Bicycles,Road,medium,medium,544.05,376.84
+22,Norco Bicycles,Road,medium,medium,1036.59,206.35
+23,Norco Bicycles,Standard,high,medium,1148.64,689.18
+24,Norco Bicycles,Standard,high,small,1661.92,1479.11
+25,Norco Bicycles,Standard,low,medium,363.01,290.41
+26,Norco Bicycles,Standard,low,medium,958.74,748.9
+27,Norco Bicycles,Standard,medium,medium,360.4,270.3
+28,Norco Bicycles,Standard,medium,medium,360.4,270.2999878
+29,Norco Bicycles,Standard,medium,medium,1198.46,381.1
+30,Norco Bicycles,Standard,medium,medium,1555.58,818.01
+31,Norco Bicycles,Standard,medium,small,586.45,521.94
+32,Norco Bicycles,Standard,medium,small,1216.14,1082.36
+33,OHM Cycles,Road,high,large,12.01,7.21
+34,OHM Cycles,Road,medium,medium,742.54,667.4
+35,OHM Cycles,Road,medium,medium,742.54,667.4000244
+36,OHM Cycles,Road,medium,medium,1280.28,829.51
+37,OHM Cycles,Road,medium,small,1810.0,1610.9
+38,OHM Cycles,Standard,high,medium,227.88,136.73
+39,OHM Cycles,Standard,high,medium,1458.17,874.9
+40,OHM Cycles,Standard,high,medium,2005.66,1203.4
+41,OHM Cycles,Standard,low,medium,71.16,56.93
+42,OHM Cycles,Standard,low,medium,1793.43,248.82
+43,OHM Cycles,Standard,medium,medium,183.86,137.9
+44,OHM Cycles,Standard,medium,medium,235.63,125.07
+45,OHM Cycles,Standard,medium,medium,795.34,101.58
+46,OHM Cycles,Standard,medium,medium,912.52,141.4
+47,OHM Cycles,Standard,medium,medium,1227.34,770.89
+48,OHM Cycles,Standard,medium,medium,1636.9,44.71
+49,OHM Cycles,Touring,low,medium,1073.07,933.84
+50,Solex,Road,medium,large,1777.8,820.78
+51,Solex,Road,medium,medium,416.98,312.74
+52,Solex,Road,medium,medium,416.98,312.7350159
+53,Solex,Road,medium,small,1703.52,1516.13
+54,Solex,Standard,high,large,1842.92,1105.75
+55,Solex,Standard,high,medium,748.17,448.9
+56,Solex,Standard,high,medium,1024.66,614.8
+57,Solex,Standard,low,medium,945.04,507.58
+58,Solex,Standard,low,medium,1289.85,74.51
+59,Solex,Standard,medium,large,202.62,151.96
+60,Solex,Standard,medium,large,1061.56,733.58
+61,Solex,Standard,medium,large,1071.23,380.74
+62,Solex,Standard,medium,medium,71.49,53.62
+63,Solex,Standard,medium,medium,100.35,75.26
+64,Solex,Standard,medium,medium,441.49,84.99
+65,Solex,Standard,medium,medium,478.16,298.72
+66,Solex,Standard,medium,medium,575.27,431.45
+67,Solex,Standard,medium,medium,1151.96,649.49
+68,Solex,Standard,medium,medium,1163.89,589.27
+69,Solex,Standard,medium,medium,1483.2,99.59
+70,Solex,Standard,medium,medium,1577.53,826.51
+71,Solex,Standard,medium,medium,1945.43,333.18
+72,Solex,Touring,medium,large,2083.94,675.03
+73,Trek Bicycles,Mountain,low,medium,574.64,459.71
+74,Trek Bicycles,Road,low,medium,980.37,234.43
+75,Trek Bicycles,Road,low,small,1720.7,1531.42
+76,Trek Bicycles,Road,medium,large,1894.19,598.76
+77,Trek Bicycles,Road,medium,medium,290.62,215.14
+78,Trek Bicycles,Road,medium,medium,533.51,400.13
+79,Trek Bicycles,Standard,high,medium,358.39,215.03
+80,Trek Bicycles,Standard,high,medium,495.72,297.43
+81,Trek Bicycles,Standard,low,medium,1057.51,154.4
+82,Trek Bicycles,Standard,medium,large,1469.44,596.55
+83,Trek Bicycles,Standard,medium,large,2091.47,388.92
+84,Trek Bicycles,Standard,medium,medium,499.53,388.72
+85,Trek Bicycles,Standard,medium,small,1386.84,1234.29
+86,Trek Bicycles,Standard,medium,small,1775.81,1580.47
+87,WeareA2B,Road,low,small,1172.78,1043.77
+88,WeareA2B,Standard,low,medium,642.31,513.85
+89,WeareA2B,Standard,medium,medium,60.34,45.26
+90,WeareA2B,Standard,medium,medium,752.64,205.36
+91,WeareA2B,Standard,medium,medium,1065.03,230.09
+92,WeareA2B,Standard,medium,medium,1228.07,400.91
+93,WeareA2B,Standard,medium,medium,1231.15,161.6
+94,WeareA2B,Standard,medium,medium,1292.84,13.44
+95,WeareA2B,Standard,medium,medium,1762.96,950.52
+96,WeareA2B,Standard,medium,medium,1769.64,108.76
+97,WeareA2B,Standard,medium,medium,1807.45,778.69
+98,WeareA2B,Standard,medium,medium,1992.93,762.63
+99,WeareA2B,Standard,medium,small,175.89,131.92
+100,WeareA2B,Standard,medium,small,1415.01,1259.36
+101,WeareA2B,Touring,medium,large,1362.99,57.74
+102,WeareA2B,Touring,medium,large,1890.39,260.14
+103,WeareA2B,Touring,medium,medium,1466.68,363.25
