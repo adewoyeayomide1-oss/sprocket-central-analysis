@@ -1,4 +1,4 @@
--- Sprocket Central: analysis queries (DuckDB version)
+-- Sprocket Central: analysis queries (DuckDB)
 -- Tables: FactSales, DimCustomer, DimProduct, DimDate, Shortlist, Excluded
 -- "Approved" means FactSales.is_approved = 1. Missing-product orders have product_key 0 and NULL profit.
 
@@ -152,5 +152,3 @@ UNION ALL SELECT 'fact rows with no matching product', COUNT(*) FROM FactSales f
 UNION ALL SELECT 'fact rows with no matching date', COUNT(*) FROM FactSales f LEFT JOIN DimDate d ON d.date_key = f.date_key WHERE d.date_key IS NULL
 UNION ALL SELECT 'duplicate transaction ids', COUNT(*) - COUNT(DISTINCT transaction_id) FROM FactSales
 UNION ALL SELECT 'duplicate customer ids', COUNT(*) - COUNT(DISTINCT customer_id) FROM DimCustomer;
-
--- DuckDB version: date_diff and CAST replace SQLite's julianday and date().

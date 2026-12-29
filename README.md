@@ -268,7 +268,7 @@ Tiers: High 246, Medium 477, Low 237. By state: NSW 487, VIC 253, QLD 220. By we
 
 ## Dashboard
 
-A five-page Power BI report in `powerbi/`, built on the star schema with a KPMG-blue theme.
+A five-page Power BI report in `powerbi/`, built on the star schema with a KPMG-blue theme. **No Power BI needed to view it: open [`powerbi/Sprocket_Central_Dashboard.pdf`](powerbi/Sprocket_Central_Dashboard.pdf) for all five pages.**
 
 | Page | What it answers |
 |---|---|
@@ -303,8 +303,6 @@ Ten commented queries in `sql/sprocket_queries_duckdb.sql` repeat the main analy
 
 The headline numbers agree across Python, SQL and Power BI.
 
-`sql/sprocket_queries.sql` is the same set written for SQLite.
-
 ## Repository structure
 
 ```
@@ -320,9 +318,8 @@ sprocket-central-analysis/
 │   └── statistical_tests.py   reproduces every p-value in the report
 ├── sql/
 │   ├── load_data.sql          builds the DuckDB database from data/
-│   ├── sprocket_queries_duckdb.sql
-│   └── sprocket_queries.sql   SQLite version
-├── powerbi/                   .pbix, theme files and a PDF export
+│   └── sprocket_queries_duckdb.sql
+├── powerbi/                   .pbix, theme files and Sprocket_Central_Dashboard.pdf
 ├── report/                    the written report (PDF)
 ├── results/                   output of the SQL queries
 └── images/                    dashboard screenshots
